@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140298535359713280">Get Demo and SDK</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343340634607616">Android</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148345108060983296">Android SDK Description</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148345141073313792">SDK Introduction</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148345153190645760">SDK Integration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148345157331988480">SDK Integration FAQs</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343436158447616">Android API</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343438850846720">Android SDK Description</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343437345435648">Android FAQs</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343440127692800">Android Error Codes</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173094359491416064">Android Privacy Compliance</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148908496988827648">iOS</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/145468800156123136">Flutter</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/166118916953890816">App Server</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/183500690604494848">GUID Generation Rules</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">SDK Introduction</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="anchor-element"><h2 data-slate-node="element" class="" id="77fd3e73-28aa-4fb7-90dd-4c49473ff918"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Product Introduction</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Our product consists of three parts: management console, client SDK and mini program development tool (IDE).&nbsp; </span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="762" data-height="399" style="width: 762px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/f541c0eaf5246792.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Management console: This is the console for managing mini programs, applications, and mini program operations.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Client: This refers to the mobile client application integrated with the mini program SDK. The SDK provides a runtime environment for mini programs within the client application.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developer tools: Developers use the mini program IDE for developing, debugging, and submitting versions of mini programs. The mini program preview assistant is used for previewing and validating mini programs on mobile clients.</span></span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="c008aa93-94fa-4bbe-9efa-02d56287947d"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">How the mini program SDK Works</span></span></span></h2></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="769" data-height="438" style="width: 769px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/57c0f6226028d143.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The mini program SDK provides a runtime environment for mini programs within client apps. It communicates with the product backend to fetch mini program information and loads and runs the mini programs in the provided runtime environment.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="979cd890-6b0e-4702-abcf-8e9642de61dd"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini program SDK description</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">To keep the SDK lightweight and modular, it is divided into two categories: core SDK (mini_core) and extension SDKs.</span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Core SDK: Provides the minimal environment required to load and run mini programs. Users must integrate the core SDK to utilize basic mini program capabilities.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Extension SDKs: Provide additional features that users can integrate based on their needs.</span></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini program SDKs: </span></span></span></div><div class="table-container readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="26%"><col width="23%"><col width="27%"><col width="24%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK name</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Usage notes</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Package size</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Core SDK (mini_core)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides the minimal runtime environment   for loading mini programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">﻿-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~4.7MB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Same-layer rendering extension SDK -   Public version (mini_extra_public_x5)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Enables same-layer rendering for mini   program components.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires public version kernel. For   details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~55 KB (excluding x5 kernel)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Same-layer rendering extension SDK -   Dynamic version (mini_extra_dynamic_x5)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Enables same-layer rendering for mini   program components.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires dynamic version kernel. For   details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~56.7 KB (excluding x5 kernel)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Same-layer rendering extension SDK - Static   version (mini_extra_static_x5_new)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Enables same-layer rendering for mini   program components.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires static version kernel. For   details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~54.4 KB (excluding x5 kernel)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">QR code extension SDK (mini_extra_qrcode)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides QR code scanning capabilities.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 35 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Map extension SDK - Tencent Maps version   (mini_extra_map)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Supports Tencent Maps for location and   map services.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires Tencent Maps SDK and   dependencies. For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">About 156.4 KB, the volume does not   include Tencent Map SDK</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Map extension SDK - Huawei Maps version   (mini_extra_huawei_map)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Supports Huawei Maps for location and map   services.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires Huawei Maps SDK and   dependencies. For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~236.8KB (excluding Huawei Maps SDK)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Map extension SDK - Google Maps Version   (mini_extra_google_map)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Supports Google Maps for location and map   services.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires Google Maps SDK and   dependencies. For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~153.2KB (excluding Google Maps SDK)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Live streaming extension SDK   (mini_extra_trtc_live)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides live streaming capabilities for   mini programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires Tencent TRTC dependencies. For   details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~91.4KB (excluding Tencent TRTC SDK)</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">LBS extension SDK (mini_extra_lbs)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides location-based services for mini   programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 73.8 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Bluetooth extension SDK   (mini_extra_bluetooth)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides Bluetooth API access for mini   programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 115 KB </span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">NFC extension SDK (mini_extra_nfc)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides NFC API access for mini   programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 65 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Biometric authentication extension SDK   (mini_extra_soter)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides biometric authentication API   access for mini programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 71 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Clipboard extension SDK   (mini_extra_clipboard)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides clipboard access for mini   programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~7KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Contacts extension SDK   (mini_extra_contact)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides contacts API access for mini   programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 49 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Document engine extension SDK   (mini_extra_doc)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides document preview capabilities   for mini programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Requires Tencent Document SDK. For details,   see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~40KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Media extension SDK   (mini_extra_media_support)</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides media selection API access for   mini programs.</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 568.1 KB</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area" colspan="1" rowspan="1"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Advanced video extension SDK</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(mini_extra_video)</span></span></span></div></td><td data-slate-node="element" class="selectable-area" colspan="1" rowspan="1"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provide capability support for Tencent Super Player interface</span></span></span></div></td><td data-slate-node="element" class="selectable-area" colspan="1" rowspan="1"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">It needs to be used in conjunction with </span></span></span><a class="ref" href="https://www.tencentcloud.com/document/product/266/7836?lang=en&amp;pg=" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Tencent Super Player SDK</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> and purchase a player license.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">See </span></span></span><a class="ref" href="148343432210558976" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">SDK extension components</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></td><td data-slate-node="element" class="selectable-area" colspan="1" rowspan="1"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">~ 25KB</span></span></span></div></td></tr></tbody></table></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&nbsp;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#77fd3e73-28aa-4fb7-90dd-4c49473ff918">Product Introduction</a></div><div class="toc-item" data-indent="0"><a href="#c008aa93-94fa-4bbe-9efa-02d56287947d">How the mini program SDK Works</a></div><div class="toc-item" data-indent="0"><a href="#979cd890-6b0e-4702-abcf-8e9642de61dd">Mini program SDK description</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

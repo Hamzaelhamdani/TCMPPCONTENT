@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625277022208">Role and User Permission Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625244516352">Mini Program Release</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625213059072">Application Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625182650368">Platform management（1.7）</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625151193088">User Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625119735808">Team Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625087229952">Operations Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/164312928487301120">Mini Program Code Hardening</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/164312928432775168">Mini Program Content Moderation</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/179445510983241728">Security Center</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/179445510890967040">Email Management</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">Application Management</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="anchor-element"><h2 data-slate-node="element" class="" id="1006eea4-1df5-4c97-99d4-23e6ad07045a"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Application List</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="b32eb5ea-d9db-400e-8ee4-591758e37401"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Users with permissions can create applications and obtain the &lt;1&gt;configuration files&lt;/1&gt; of applications owned by the team. These files are very important.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="4987a6fc-b531-487e-b1eb-33ffa57d2925"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Application: Users with permissions can create an application directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: Corporate governance right holders can further filter the application lists by selecting the corresponding team from the filter box at the top.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Modify: Users with permissions can alter the basic descriptive information of an application, and modify the Package Name for Android or the Bundle ID for iOS.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Details: Users with permissions can view the application's </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">configuration files(which are of utmost importance)</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">, and sensitive APIs.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="804" data-height="102" style="width: 804px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/8bf0637b723759d1.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="a92fcb4f-e213-4570-bd34-fb9681ae18a3"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Binding Approval</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="90f0108c-8eeb-4bf0-bc0f-49d989d58313"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Users with permissions can approve applications associated with mini program requests within the team.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="b889d286-488d-483b-be40-fcde08660948"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Application: Users with permissions can create an application directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: The filter box at the top can be used to select a specific application, further filtering the request list. It also allows for the selection of bound, pending, and historical records to view the association between mini programs and applications.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Immediate Approval: Approve or reject the association request between the mini program and the current application.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Unbind: Dissociate the mini program from the current application.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">View Details: View the list of sensitive API requests associated with the mini program.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="641" data-height="121" style="width: 641px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/5b3fbd8e39c2ff0e.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="7d911b48-33dc-4d23-8f01-b34d8bd570f3"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini Program Review</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="ed9796e3-829e-43bb-94f8-086da05ca297"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Users with the application review authority can approve requests for releasing mini program versions.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="34787fad-ae0f-40ad-a126-4bae43c0744a"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: You can use the filter box at the top to select the relevant team and application to further filter the review list. It also allows for selection of pending or reviewed requests to view the release review records for mini programs within applications.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Review: Review the association request between the mini program and the current application.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Details: Examine the review information of the associated mini program's online version within the current application.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="804" data-height="74" style="width: 804px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/896c4295116282d9.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="25ba32c8-45e1-430d-892a-4f0a765dfed0"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">API Review</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="d67b862f-31e9-460f-9d51-7a4c71f36ab2"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Perform entry and approval operations for the mini program's API calls within the application that involve obtaining sensitive information from end users.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="8b06c46f-b63d-4574-901f-99f688b968ac"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Add Sensitive APIs: Users with permissions can choose to add the sensitive APIs preset by the platform to the application.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: You can use the top filter box to select the team and application, further filtering the list of sensitive APIs owned by each application within the team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Add: Consistent with the function </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Add Sensitive API</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">, but the application of the current entry will be selected as the target application by default.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Delete: Remove the entry of the selected sensitive API.</span></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#1006eea4-1df5-4c97-99d4-23e6ad07045a">Application List</a></div><div class="toc-item" data-indent="1"><a href="#b32eb5ea-d9db-400e-8ee4-591758e37401">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#4987a6fc-b531-487e-b1eb-33ffa57d2925">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#a92fcb4f-e213-4570-bd34-fb9681ae18a3">Binding Approval</a></div><div class="toc-item" data-indent="1"><a href="#90f0108c-8eeb-4bf0-bc0f-49d989d58313">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#b889d286-488d-483b-be40-fcde08660948">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#7d911b48-33dc-4d23-8f01-b34d8bd570f3">Mini Program Review</a></div><div class="toc-item" data-indent="1"><a href="#ed9796e3-829e-43bb-94f8-086da05ca297">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#34787fad-ae0f-40ad-a126-4bae43c0744a">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#25ba32c8-45e1-430d-892a-4f0a765dfed0">API Review</a></div><div class="toc-item" data-indent="1"><a href="#d67b862f-31e9-460f-9d51-7a4c71f36ab2">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#8b06c46f-b63d-4574-901f-99f688b968ac">Specific Functional Operations</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625277022208">Role and User Permission Management</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625244516352">Mini Program Release</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625213059072">Application Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625182650368">Platform management（1.7）</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625151193088">User Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625119735808">Team Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070625087229952">Operations Management</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/164312928487301120">Mini Program Code Hardening</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/164312928432775168">Mini Program Content Moderation</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/179445510983241728">Security Center</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/179445510890967040">Email Management</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">Mini Program Release</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="anchor-element"><h2 data-slate-node="element" class="" id="42cc0d6a-4834-46bf-95ea-d34c2a69d07c"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini Program List</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="3db4b6a3-c254-4cbd-8cc2-d4e834f05e76"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini program developers can create mini program projects, while the platform concurrently provides the download link for the latest version of the IDE.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="4987a6fc-b531-487e-b1eb-33ffa57d2925"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Mini Program: Users with permissions can create a mini program directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: Corporate governance right holders can further filter the mini program lists by selecting the corresponding team from the filter box at the top.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Edit: Users with permissions can modify the fundamental descriptive information of the mini program.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Details: Users with permissions can view the mini program's App ID (keep this crucial ID information safe) and download the latest version of the IDE tool.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="666" data-height="109" style="width: 666px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/06f9722d3ba669fe.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="d881cd82-9ad0-4009-9a5b-cbca30e7f0ce"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Binding Application</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="8a3ee711-fcad-4b45-b873-8dda7e843e45"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini program developers can associate and bind different mini programs with various applications under the same enterprise.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="747a826e-dd8e-459b-a237-bad852c0b4d0"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Mini Program: Users with permissions can create a mini program directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: Corporate governance right holders can further filter the mini program lists by selecting the corresponding team from the filter box at the top.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request for Binding: Developers can select the desired application for binding association from the list of applications awaiting binding.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Unbind: Developers can select the desired application from the list of bound applications and proceed with the unbinding operation.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="636" data-height="300" style="width: 636px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/ab1ef353b5e5bc04.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="f9d0d7fe-01f8-4784-9851-c3b56421ebc3"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Version Management</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="5d72947c-17a2-44f4-9cdb-70932781680a"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini program developers can control the release of each mini program version. </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">It's important for business personnel to note that this release will affect all applications associated with the mini program</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="2e5b716b-0a2c-454f-a506-8aca8473b8b5"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Mini Program: Users with permissions can create a mini program directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: Corporate governance right holders can further filter the mini program lists by selecting the corresponding team from the filter box at the top.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Version Overview: This displays the current online version of the mini program, the progress of version review, and information about the development version.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Review Record: This displays the review records of past version releases of the current mini program.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Go Live: Once the review process is completed, users with permissions can initiate the release.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Add Version: Using the form of a code package, upload the files obtained from packaging with the TCMPP IDE tool here for the release of a new version.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Submit Version for Review: Submit the current development version to the application administrator for review.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Configure Trial Version: Configure the opening page of the mini program using relative address configuration；</span></span></span></span></div><div class="tse-level-1" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span><div class="element image inline-image" data-slate-node="element" data-slate-inline="true" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="791" data-height="434" style="width: 791px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/589712a775f3d903.png" style=""></div></div></figure></div><span data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></span></div><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="5344cdf1-3611-4c5c-9e8e-a2a4a577abc7"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Release</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developers can release the mini program in grayscale to some users before the new version of the mini program is officially launched. Enter the mini program platform console, in </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Version Management</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> &gt; </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Grayscale Release</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">, click New Grayscale Task to start the grayscale release process.</span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="804" data-height="150" style="width: 804px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/c4eb01acb10e9adb.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="882561a1-8874-46c0-806e-e9e71539357b"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Progress</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale version: Grayscale release is a special form of release and online of Mini programs version. Therefore, the version released in gray level must have passed the applet review, have not been launched yet andhave a version number higher than the online version.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Gray task name: fill in the gray task name for differentiation, no more than 20 characters.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Time: Select the start and end time of the grayscale process. The end time of the grayscale process cannot be earlier than the time point when the creation is confirmed.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Number of Grayscale: Set the limit on the total number of users of grayscale distribution.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Effective Application: Select from all associated applications of the current Mini programs. After checking an application, you can enter the version number range limit of the application below (if the version number range is empty, there is no limit).</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Effective Platform: Select from Android and iOS platforms, and fill in the beginning and end version number of the corresponding operating system after checking.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Grayscale Objects: Deliver grayscale versions to a specific set of users by adding push object criteria. Currently supports GUID, custom device identification, user account three conditions. Developers can manually enter the push object information, also can through the txt batch upload object allowlist.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Networking mode: Select whether to drop down the grayscale version in a specific network environment.</span></span></span></span></div><div class="tse-hint info" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Note</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: inherit;"><span data-slate-string="true">：</span></span></b></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Take the intersection between multiple gray conditions, and no gray version will be released after reaching the limit of one of the conditions.</span></span></span></div></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="894617b7-309d-43d1-a588-3d3d958d2dfb"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Gray Tasks</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">On a grayscale publishing page, multiple grayscale tasks in the list are sorted by creation time from late to early. Each gray task has the status of To Be Released, Being Released, Paused, Ended, etc. The flow mode of tasks in various statuses is shown in the following figure:</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">ClickGrayscale Progress to view the release of the current gray scale task.</span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="804" data-height="236" style="width: 804px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/67932c3a2f20ccab.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Click Grayscale Progress to view the release of the current gray scale task.</span></span></span></div><div class="tse-hint info" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Note</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: inherit;"><span data-slate-string="true">：</span></span></b></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When a developer releases an Mini programs version online, the grayscale task with the same version number or smaller version number will automatically end, and all users will upgrade to the latest released version.</span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="13ecdbab-4eef-42e8-95e9-4c6346718281"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Development management</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="3da61978-ed3c-465e-b829-f10c3ebd9354"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Provides domain setting, sensitive API permission request, and real-time log query functions for mini program developers.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="a6cf77da-9942-4ceb-9b1a-c44888ff739b"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Create Mini Program: Users with permissions can create a mini program directly, and the associated code resources will belong to the user's team.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Filter: Corporate governance right holders can further filter the mini program lists by selecting the corresponding team from the filter box at the top.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Domain Name Settings</span></span></span></span></div><div data-slate-node="element" class="tse-level-1 tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Add Domain Name: Mini program developers can add new valid Request domain names, business domain names, valid Socket domain names, valid UploadFile domain names, valid DownloadFile domain names, valid UDP domain names, and valid TCP domain names.</span></span></span></span></div><div data-slate-node="element" class="tse-level-1 tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">View Domain Name Blocklist/Allowlist: Developers can only view the blocklist and allowlist set under the enterprise. The setting permissions can only be set by the permission holder in </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Platform Management</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&gt;</span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Domain Name Management</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Interface Permission</span></span></span></span></div><div data-slate-node="element" class="tse-level-1 tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request Permission: Mini program developers can only apply for the use of sensitive API permissions added by the application manager.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Real-Time Logs</span></span></span></span></div><div data-slate-node="element" class="tse-level-1 tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Search Criteria: The search criteria include time, log level dimensions (all, info and above, warn and above, error and above), system type, Guid, page link, filterMsg content, basic library version, and client version.</span></span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="664a7b95-abd1-452e-9197-7bf64916db23"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Settings</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="053f16b6-fbe3-4479-97bf-8d842affd0d3"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">You can set up a user privacy protection agreement and make modifications directly based on the provided template.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="6e07afff-967d-45e3-9f81-3a8855edf6e4"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline applet</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="53f71bd1-58ec-4508-9a8c-53aa100151d7"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Functional Purpose</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline mini programs are mini programs built into the host App. The mini program package needs to be downloaded from the console, imported into the host App project, and packaged together with the App. During the use of the App, the user opens a built-in mini program without downloading it from the backend. The mini program can be opened and run even without a network connection.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="be1f09f6-58cd-4f20-b2d9-aa0a2909717a"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific Functional Operations</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">1. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Download the applet that needs to be preset from the console.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">2. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Copy the downloaded applet package to the customized assets directory. Offline applet must strictly abide by the naming rules and cannot be modified at will.</span></span></span></span></div><blockquote data-slate-node="element" class=""><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline mini program naming rules: {miniAppId}_{miniAppVersion}.apkg</span></span></span></div></blockquote><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="429" data-height="362" style="width: 429px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/392344015fb9dc71.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">3. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">In the SDK initialization configuration, specify the asset directory where the offline applet was placed in the previous step.</span></span></span></span></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="447" data-height="281" style="width: 447px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/90d09c6d640390ae.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="83213ca1-2c6e-47bc-81ab-1315d08fff0f"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Precautions</span></span></span></h3></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline mini programs also need to go through the normal mini program binding application and publishing process. Only online mini programs can download offline packages.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline mini programs are suitable for version management logic such as new version release, version rollback, and delisting. When the online version is inconsistent with the preset version, the client will pull the online version normally.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When the mini program is removed from the shelves, the corresponding offline mini program preset in the App cannot be used normally.</span></span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="18eca8fd-47b2-43c9-8335-f5b6581b4575"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Delete applet</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="137380ce-57f3-4f18-a4a8-ddae59b00df3"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Function Description</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Offline mini programs are mini programs built into the host App. The mini program package needs to be downloaded from the console, imported into the host App project, and packaged together with the App. During the use of the App, the user opens a built-in mini program without downloading it from the backend. The mini program can be opened and run even without a network connection.</span></span></span></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="4e531bd3-1ca7-4ee7-ad09-08db3ddb5544"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Specific functional operations</span></span></span></h3></div><div class="tse-hint warn" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: rgb(255, 120, 0);"><span data-slate-string="true">WARN：</span></span></b></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">After the mini program is deleted, the mini program analysis, audit records, release records, mini program version records, version audit records, mini program application binding records, grayscale tasks, formal task delivery tasks and other information will be deleted. Please Business parties should operate with caution.</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Platform administrators, team administrators (complete teams), and mini program team administrators can delete all unpublished or delisted mini programs in Mini Program Management &gt; Mini Program List.</span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="804" data-height="72" style="width: 804px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/1ddd6bc5da0aaafc.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="tse-level-1" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#42cc0d6a-4834-46bf-95ea-d34c2a69d07c">Mini Program List</a></div><div class="toc-item" data-indent="1"><a href="#3db4b6a3-c254-4cbd-8cc2-d4e834f05e76">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#4987a6fc-b531-487e-b1eb-33ffa57d2925">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#d881cd82-9ad0-4009-9a5b-cbca30e7f0ce">Binding Application</a></div><div class="toc-item" data-indent="1"><a href="#8a3ee711-fcad-4b45-b873-8dda7e843e45">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#747a826e-dd8e-459b-a237-bad852c0b4d0">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#f9d0d7fe-01f8-4784-9851-c3b56421ebc3">Version Management</a></div><div class="toc-item" data-indent="1"><a href="#5d72947c-17a2-44f4-9cdb-70932781680a">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#2e5b716b-0a2c-454f-a506-8aca8473b8b5">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#5344cdf1-3611-4c5c-9e8e-a2a4a577abc7">Grayscale Release</a></div><div class="toc-item" data-indent="1"><a href="#882561a1-8874-46c0-806e-e9e71539357b">Grayscale Progress</a></div><div class="toc-item" data-indent="1"><a href="#894617b7-309d-43d1-a588-3d3d958d2dfb">Gray Tasks</a></div><div class="toc-item" data-indent="0"><a href="#13ecdbab-4eef-42e8-95e9-4c6346718281">Development management</a></div><div class="toc-item" data-indent="1"><a href="#3da61978-ed3c-465e-b829-f10c3ebd9354">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#a6cf77da-9942-4ceb-9b1a-c44888ff739b">Specific Functional Operations</a></div><div class="toc-item" data-indent="0"><a href="#664a7b95-abd1-452e-9197-7bf64916db23">Settings</a></div><div class="toc-item" data-indent="1"><a href="#053f16b6-fbe3-4479-97bf-8d842affd0d3">Functional Purpose</a></div><div class="toc-item" data-indent="0"><a href="#6e07afff-967d-45e3-9f81-3a8855edf6e4">Offline applet</a></div><div class="toc-item" data-indent="1"><a href="#53f71bd1-58ec-4508-9a8c-53aa100151d7">Functional Purpose</a></div><div class="toc-item" data-indent="1"><a href="#be1f09f6-58cd-4f20-b2d9-aa0a2909717a">Specific Functional Operations</a></div><div class="toc-item" data-indent="1"><a href="#83213ca1-2c6e-47bc-81ab-1315d08fff0f">Precautions</a></div><div class="toc-item" data-indent="0"><a href="#18eca8fd-47b2-43c9-8335-f5b6581b4575">Delete applet</a></div><div class="toc-item" data-indent="1"><a href="#137380ce-57f3-4f18-a4a8-ddae59b00df3">Function Description</a></div><div class="toc-item" data-indent="1"><a href="#4e531bd3-1ca7-4ee7-ad09-08db3ddb5544">Specific functional operations</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140298535359713280">Get Demo and SDK</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148343340634607616">Android</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/148908496988827648">iOS</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/145468800156123136">Flutter</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/166118916953890816">App Server</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/166125400344588288">Header Information</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831379805331456">Payment Development Notes</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/175274232498049024">Mini Game Payment: Parameter Application and Configuration</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/175270557061169152">Mini Game Payment Signature and Verification</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831393093935104">Mini Program Payment:  Parameter Application and Configuration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831536590503936">Mini Program Payment: Signature and Verification</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831560385007616">Superapp Payment Certificate Signature</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831558002331648">Decrypt Callback Messages</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831555834122240">Initiate Payment Signature</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/173831592315195392">APIv3 Certificate Signature</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/175269846199795712">API List</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/183500690604494848">GUID Generation Rules</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">APIv3 Certificate Signature</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="anchor-element"><h2 data-slate-node="element" class="" id="02a6d2d2-5189-453a-8d0f-9894fc77b246"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Overview</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developers must sign and verify signatures for all request-response scenarios, API callbacks, and payment initiation within the superapp's payment API.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="083ca697-dcde-4db2-bae9-3dc5107a10c8"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When is a signature required? How to sign?</span></span></span></h2></div><div class="anchor-element"><h3 data-slate-node="element" class="" id="808d1078-609f-4509-ab63-f7a873482b37"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request the superapp's payment API</span></span></span></h3></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Merchants need to use their API certificate to create request signatures when calling the superapp's payment API. The signing method varies based on the request parameters. Refer to the following guidelines for details.</span></span></span></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="113e3553-7fb1-43a5-9769-d53f87695db9"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">How to create a request signature</span></span></span></h4></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="abd265f7-a480-4532-a053-8a71e02dca83"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Merchant API certificate</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The merchant API certificate is required to create a request signature.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">We have got the merchant API certificate and stored the corresponding merchant API private key (apiclient_key.pem) locally.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Merchant ID: 202003191046</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Certificate serial number: 526807E51G82219FOC2D5D3E6AB8ED1S8SDS8787AS</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">API certificate private key: Save the following file in PEM format. To avoid confusion with your actual public and private keys, we have saved it as apiclient_test_key.pem.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Note:</span></b></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The following is a sample key and is not actually usable.</span></span></span></div><div data-slate-node="element" class="code-block-wrap auto-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn active"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-----BEGIN PRIVATE KEY-----\nMIIEuwIBADALBgkqhkiG9w0BAQEEggSnMIIEowIBAAKCAQEA1WFrv7DQ2FeBB2ZR\n/bh+W/38+Rgcs/yxTdd0/9r5DWYvB6Lhc0pqaNnrmZUc+Uih6CELe1K3AAvg0+6A\njfcLV/aqNx4xdwqfLt2P1F7TsyGJZWMe5OoPmwzel8zRpGcqY/WdmevEEFqmIc/r\nWVa1fOCM9eIzP9QQbgT7tKXa/ixi5B5y8B0pShYJuyE2M8GimvbDbnaatMQJlwFP\nO9fxU7cRZBdkDcUB8dMxl2ZfTHZjEC6ypR4Ux5vnPIB9hH7qHFbc6W9ueEfVRTk3\neeoVnbmZJHliWBqtv89Tm0uMk+fD2ZayRA+TuwFajt0NTcbnM6kM0cuuyEyd7bnE\nWFKuAwIDAQABAoIBACS+8CVEt9Jpz0iM8FW3Ldt9s9DZvCeqvoXfMsDU3srV7Adu\nn1CRYh3IWXBLY3/yaB9ngWitZ+JUKVWV3wGTp5pwWgO/6VjMtXkGorw50E8q2VRi\na3GUdTeIUdTmarvbIEuygn99QHhog++StL7f1cU5jkzRtW2qgWHQ7d/AKCRZA+R1\nnUwNaQHdz2Fn5a5cQsULgNCf0Rfn4MxgsvGl3ZVcJVUiumEDfV2TDcLz2wEaWvTo\nOhD6bN+Ug0LuucmuwC9FzR7DUNxWxmQpAdPMbAfku47K9ARqHfUjNXtBUktGdo6x\nfmdm/fNTodSzziu4Sn87iQU0R7VU8TT2Wx1l/jECgYEA3/3yqEWSwjCY/hs+rq9O\nrhF4vVyd8az7X+KCKiYZl51oRiRSso8dWvuVixpx3ZW8vp81K2eq9h6BmuePMVZK\nH8PV8LbNbuLUn/cTREo7JcT0jUFSfwyMiu6De23fyCSb3fM4EFdjuywTn0d+RIr5\nlnurFc8mRWTTX0E+kht7K50CgYEA899JYDMqs7GU+Gg8vNEHL3ux4VIGWaV0LPFj\nn4UNn0aT3t0M+OgWm9K1tCSi5PPkmkAt8wCOtKPmSiq1CQeWa8HX+JHkMiEYO6Ki\nHecXmZlUr/yXMhCTkkxwNsFAFxP1KYOm91+ka6w+l7/qcjan+WZsYT2XpSTx0LV5\nPma8Hh8CgYABUNuZE3eOPnzXmU9f9VWv/hhIfH/NCKgdYxZCqyChXGJdbx8xP1f7\nzdiODaS3mYaXVBYa4CwH8BvwzgVwU8Jxt1PNazV/vkNjgS8SyqDYUvTg045pgqhc\ntJP/KKEU6uojfqdIqUrDsbmXyPK78lkPAkD6CtJ9u97mA1sbvp+VnQKBgFp41qba\ntJfPZJ23RfkibtD9yaL2pCZzzCK0NqpCWShirY77YMmiiGishf5brRbVKFTVRHan\nGUoIl/Gh4GGGMBav5ihwL0Etp+jPz+baCZZRHOrhAVJwdd7LfsHBdb5aCBSro7CY\nCc5sKxhu+VH/1tceWUzF5dE9YHx2JpGw2U8vAoGBAL2Wp4S2dA+zKfhX7QOCLl3q\nXYujhL1dgZBaDonWtOrn7llLSqaryD/TH8C6QRVrsXpLdwuSLx7tzQnG81ptO49Q\nuCVFbGF5RwCf8Wq8OlYuJ/MS9GsE+Ux2EYVX3DD5zV6gtN11c7NsTEan9fRpgZjt\n2kuvKl1oec/Rh8fbmqid\n-----END PRIVATE KEY-----</span></span></span></div></pre></div></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="2820db68-523d-41cb-b855-4ab055319d37"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Construct the signature string</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">We ask that the merchant's technical developers construct the signature string according to the rules outlined in this document. The superapp's payment will use the same method to construct the signature string. If the merchant constructs the signature string incorrectly, the signature verification will fail. Below is the specific format of the signature string.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The signature string consists of five lines, with each line representing a parameter. It ends with a newline character (\n, ASCII value 0x0A), including the last line. If a parameter itself ends with \n, an additional \n should be appended.</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">HTTP request method\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">URL\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request timestamp\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request random string\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request body\n</span></span></span></div></pre></div></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="9fa966c6-fdd0-402c-b794-0827e1391a4a"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1. Request parameters with path parameters</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Take the order query API as an example.</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="36f6f64a-9c57-430a-ab8d-ba1a8df03d7d"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 1: Get the HTTP request method.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">GET</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="72389435-1892-48ec-9819-1f12297bb857"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 2: Get the absolute URL of the request.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The URL for the query order API is /v3/pay/transactions/out-trade-no/{out_trade_no}. The path includes the parameter out_trade_no, which should be replaced with the actual merchant order number, e.g., 1217752501201407033233368018.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">/v3/pay/transactions/out-trade-no/1217752501201407033233368018</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="da34f9a4-3f84-443b-be3d-557bc277b676"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 3: Get the current system timestamp when the request is initiated.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This is the total number of seconds from 00:00:00 GMT on January 1, 1970 (08:00:00 Beijing time on January 1, 1970) to the present. The superapp's payment will reject requests made a long time ago, so merchants should ensure their system time is accurate.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">date +%s </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1554208460</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="323b85c4-0b19-4f65-9adf-2794556ff43d"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 4: Generate a request random string.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> E6F165123B4E32D8D0D6</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="8c21adf2-26d7-446a-81f6-acb3391c1bcd"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 5: Get the request body.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For this API, the request body is an empty string, so just append a \n.</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="03b4c572-b92f-4f0e-a8da-ad39f1b4c97d"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 6: Construct the request signature string according to the rules above.</span></span></span></h5></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">POST\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">/v3/pay/transactions/jsapi\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1554208460\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">E6F165123B4E32D8D0D6\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">{"appid":"wxd678efh567hg6787","mchid":"1230000109","description":"Image","out_trade_no":"1217752501201407033233368018","notify_url":"https://www.weixin.qq.com/wxpay/pay.php","amount":{"total":100,"currency":"USD"},"payer":{"openid":"oUpF8uMuAJO_M2pxb1Q9zNjWeS6o"}}\n</span></span></span></div></pre></div></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="29faa534-65e4-4f01-bc07-3532e66a2ca6"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">2. Request parameters with body parameters</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Take the order API as an example.</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="8a6e474e-d32f-4131-859e-cf21a6c76197"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 1: Get the HTTP request method.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">POST</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="af34f060-96f7-46c9-bcc8-73c87b47c856"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 2: Get the absolute URL of the request, excluding the domain part.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">/v3/pay/transactions/jsapi</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="1b4bab9f-9578-43ca-8f68-c6e720e545a1"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 3: Get the current system timestamp when the request is initiated.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This is the total number of seconds from 00:00:00 GMT on January 1, 1970 (08:00:00 Beijing time on January 1, 1970) to the present. The superapp's payment will reject requests made a long time ago, so merchants should ensure their system time is accurate.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">date +%s </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1554208460</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="5f6ccdd0-78c3-49f1-b663-604c14c2add7"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 4: Generate a request random string.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> E6F165123B4E32D8D0D6</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="a4d1f5ab-c2f4-4cd9-bed4-03352541a976"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 5: Get the request body.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">You can place all parameters on one line; the body parameter in the signature request should also be on one line.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Alternatively, you can calculate the signature with parameters on multiple lines; the body parameter in the request should match this format. Essentially, the body in the signature calculation should be identical to the body in the request.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Here is an example with all parameters on one line:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">{"appid":"wxd678efh567hg6787","mchid":"1230000109","description":"describe","out_trade_no":"1217752501201407033233368018","notify_url":"https://${domain}/wxpay/pay.php","amount":{"total":100,"currency":"USD"},"payer":{"openid":"oUpF8uMuAJO_M2pxb1Q9zNjWeS6o"}}</span></span></span></div></pre></div></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="3d2af76b-0c3e-4543-af48-b62b974ae5ec"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 6: Construct the request signature string according to the rules above.</span></span></span></h5></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">POST\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">/v3/pay/transactions/jsapi\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1554208460\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">E6F165123B4E32D8D0D6\n</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">{"appid":"wxd678efh567hg6787","mchid":"1230000109","description":"describe","out_trade_no":"1217752501201407033233368018","notify_url":"https://${domain}/wxpay/pay.php","amount":{"total":100,"currency":"USD"},"payer":{"openid":"oUpF8uMuAJO_M2pxb1Q9zNjWeS6o"}}</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When the request body is an empty string, simply append a \n.</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="8a75beed-d46f-4466-aa78-ce9fc932fe41"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">3. Request parameters query parameters</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Take querying the order by merchant order number as an example:</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="b552b01b-ac41-4f09-83af-451e40868331"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 1: Get the HTTP request method.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">GET</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="8eb81b8e-17e5-4358-91ba-b7b399b47b12"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 2: Get the absolute URL of the request, excluding the domain part.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Concatenate your query parameters. Suppose your query parameters are as follows:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">limit=52offset=103authorized_data={"business_type":"FAVOR_STOCK", "stock_id":"2433405"}4partner={"type":"APPID","appid":"wx4e1916a585d1f4e9","merchant_id":"2480029552"}</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(1) First, URL encode the authorized_data and partner parameters:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">limit=52offset=103authorized_data%3D%7B%22business_type%22%3A%22FAVOR_STOCK%22%2C%20%22stock_id%22%3A%222433405%22%7D4partner%3D%7B%22type%22%3A%22APPID%22%2C%22appid%22%3A%22wx4e1916a585d1f4e9%22%2C%22merchant_id%22%3A%222480029552%22%7D</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(2) Concatenate your request URL. The query parameters need to be appended at the end with '?' and the corresponding query string. Multiple strings should be linked with &amp; (Note: The following URL is on one line; due to formatting, it may appear as multiple lines, but the actual data should be on one line).</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">/v3/pay/transactions/out-trade-no/112233445566?limit=5&amp;offset=10&amp;authorized_data%3D%7B%22business_type%22%3A%22FAVOR_STOCK%22%2C%20%22stock_id%22%3A%222433405%22%7D&amp;partner%3D%7B%22type%22%3A%22APPID%22%2C%22appid%22%3A%22wx4e1916a585d1f4e9%22%2C%22merchant_id%22%3A%222480029552%22%7D</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="81383eec-bcd5-41ed-bfd2-77e006fbf449"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 3: Get the current system timestamp when the request is initiated.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This is the total number of seconds from 00:00:00 GMT on January 1, 1970 (08:00:00 Beijing time on January 1, 1970) to the present. The superapp's payment will reject requests made a long time ago, so merchants should ensure their system time is accurate.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">date +%s </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1554208460</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="595638f3-a6b0-42a7-9ec7-a71006cd5445"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 4: Generate a request random string.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> E6F165123B4E32D8D0D6</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="f2b8e798-77f6-44c9-b7a4-62d6362a3153"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 5: Get the request body.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The request body is an empty string, simply append a \n.</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="ebebc53a-59b1-4f2e-a319-00fce3c0be38"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Step 6: Construct the request signature string according to the rules above.</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When the request body is an empty string, simply append a \n.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">GET\n /v3/marketing/partnerships?limit=5&amp;offset=10&amp;authorized_data%3D%7B%22business_type%22%3A%22FAVOR_STOCK%22%2C%20%22stock_id%22%3A%222433405%22%7D&amp;partner%3D%7B%22type%22%3A%22APPID%22%2C%22appid%22%3A%22wx4e1916a585d1f4e9%22%2C%22merchant_id%22%3A%222480029552%22%7D\n 31554208460\n E6F165123B4E32D8D0D6\n \n</span></span></span></div><div class="anchor-element"><h5 data-slate-node="element" class="" id="4127bf8f-9571-4805-9d7c-cc10625fe4c5"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Calculate the signature value</span></span></span></h5></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Most programming languages provide functions to sign data. We strongly recommend that merchants use these functions to perform SHA256 with RSA signing on the signature string using their private key, and then Base64 encode the result to get the signature value.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Please pay attention to handling single and double quote escape issues. If the outer layer of the second line uses single quotes, the inner parameters do not need to be escaped. If the outer layer uses double quotes, then the double quotes within the body parameter need to be escaped.</span></span></span></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">1. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Set the HTTP Authorization Header</span></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The request passes the signature through the HTTP Authorization Header. The Authorization Header consists of two parts: the authentication type and the signature information.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Below, we demonstrate how to generate the signature using the command line.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Authorization Header: Authentication type and signature information</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The specific composition is:</span></span></span></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">2. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Authentication type. currently WECHATPAY2-SHA256-RSA2048</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ol"><span contenteditable="false" class="tse-markdown-ol-order">3. </span><span class="tse-markdown-ol-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Signature information. For parameters, see </span></span></span><a class="ref" href="173831410260164608" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Required Development Parameters</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Merchant ID (mchid) of the merchant initiating the request (including direct merchants, service providers, or channel merchants).</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Merchant API certificate serial number (serial_no), used to declare the certificate being used.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request nonce (nonce_str), which should be consistent with the nonce string used in the signature string construction.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Timestamp (timestamp), which should be consistent with the timestamp used in the signature string construction.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Signature value (signature), calculated as described above.</span></span></span></span></div><div class="tse-hint alert" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: rgb(4, 200, 220);"><span data-slate-string="true">Note：</span></span></b></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The above five signature information items do not have a specific order requirement.</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">An example of the Authorization Header is as follows. (Note that the example may have line breaks due to formatting, but the actual data should be in one line):</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Authorization Header: WECHATPAY2-SHA256-RSA2048 mchid="1900007291",nonce_str="593BEC0C930BF1AFEB40B4A08C8FB242",signature="gEuexJ547PHFV77TQ6eiE4tphVYfWfUe1Wc2dBmVnoMYU2rl/M4zhw+b3vBhuMw6AC7pteNkryLA7UWU2h+umo0OdSuuLm1++O3NckQPCSfm6dypsjn4GYm84KMqXWFrhFmyxEwIdEJDr3w1UYfxOcu55OQupfLkrt/ZzuOspnliJFrPzGQFUk7lGqMMtpz3EfbDUNxnVsHblORg3hVmuYNmbGWnS2ovU30Y2Q+iKFDxzkaXBk8LTy6HzvxizRo6Q+J4SVM7O0hKXfgo1QdI68kpzNULb3EVBXlhTyPUzhkHzzLxECL1qHl3HH2hEv8++C+4wBlsagF3j/O6PABojA==",timestamp="1554208460",serial_no="408B07E79B8269FEC3D5D3E6AB8ED163A6A380DB"</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Finally, we can construct an HTTP request that includes the signature.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(1) Please note that the body parameter in the sixth line must be on one line and cannot have line breaks, as the signature calculation was done with the body on one line. The request must be consistent with the signature calculation.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(2) Please ensure that the timestamp="1554208460" and serial_no="408B07E79B8269FEC3D5D3E6AB8ED163A6A380DB" in the Authorization Header are consistent with the values used in the signature calculation.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(3) This is just an example to illustrate the format for reference. Since the example key itself is not functional, the following request is not actually usable.</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.5 8.75C13.0188 8.75 14.25 7.51878 14.25 6V5C14.25 3.48122 13.0188 2.25 11.5 2.25H2.5C2.08579 2.25 1.75 2.58579 1.75 3C1.75 3.41421 2.08579 3.75 2.5 3.75H11.5C12.1904 3.75 12.75 4.30964 12.75 5V6C12.75 6.69036 12.1904 7.25 11.5 7.25H10.6664V6.4C10.6664 6.32572 10.6457 6.2529 10.6067 6.18971C10.5676 6.12652 10.5117 6.07545 10.4453 6.04223C10.3788 6.00901 10.3045 5.99495 10.2305 6.00162C10.1565 6.00829 10.0858 6.03543 10.0264 6.08L8.32 7.36C8.22064 7.43452 8.14 7.53115 8.08446 7.64223C8.02892 7.75331 8 7.8758 8 8C8 8.1242 8.02892 8.24669 8.08446 8.35777C8.14 8.46886 8.22064 8.56548 8.32 8.64L10.0264 9.92C10.0858 9.96457 10.1565 9.99171 10.2305 9.99838C10.3045 10.0051 10.3788 9.99099 10.4453 9.95777C10.5117 9.92455 10.5676 9.87348 10.6067 9.81029C10.6457 9.7471 10.6664 9.67428 10.6664 9.6V8.75H11.5ZM5.5 8.75C5.91421 8.75 6.25 8.41421 6.25 8C6.25 7.58579 5.91421 7.25 5.5 7.25H2.5C2.08579 7.25 1.75 7.58579 1.75 8C1.75 8.41421 2.08579 8.75 2.5 8.75H5.5ZM14.25 13C14.25 13.4142 13.9142 13.75 13.5 13.75H2.5C2.08579 13.75 1.75 13.4142 1.75 13C1.75 12.5858 2.08579 12.25 2.5 12.25H13.5C13.9142 12.25 14.25 12.5858 14.25 13Z"></path></svg></div></div></div><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">curl -X POST \</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  https://${domain}/openserver/v3/pay/transactions/jsapi \</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  -H 'Authorization: WECHATPAY2-SHA256-RSA2048 mchid="202003191046",nonce_str="E6F165123B4E32D8D0D6",signature="gEuexJ547PHFV77TQ6eiE4tphVYfWfUe1Wc2dBmVnoMYU2rl/M4zhw+b3vBhuMw6AC7pteNkryLA7UWU2h+umo0OdSuuLm1++O3NckQPCSfm6dypsjn4GYm84KMqXWFrhFmyxEwIdEJDr3w1UYfxOcu55OQupfLkrt/ZzuOspnliJFrPzGQFUk7lGqMMtpz3EfbDUNxnVsHblORg3hVmuYNmbGWnS2ovU30Y2Q+iKFDxzkaXBk8LTy6HzvxizRo6Q+J4SVM7O0hKXfgo1QdI68kpzNULb3EVBXlhTyPUzhkHzzLxECL1qHl3HH2hEv8++C+4wBlsagF3j/O6PABojA==",timestamp="1554208460",serial_no="408B07E79B8269FEC3D5D3E6AB8ED163A6A380DB"' \</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  -H 'Accept: application/json' \</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  -H 'Content-Type: application/json' \</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  -d '{"appid":"mp1bfa1hnwvaluqb","mchid":"202003191046","description":"goods desc","out_trade_no":"84ssadasd125e32463542341342","notify_url":"https://mini.demo.com/pay/callback:","amount":{"total":100,"currency":"USD"},"payer":{"openid":"oae60e19213a17344EhDZBb25849"}}'</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#02a6d2d2-5189-453a-8d0f-9894fc77b246">Overview</a></div><div class="toc-item" data-indent="0"><a href="#083ca697-dcde-4db2-bae9-3dc5107a10c8">When is a signature required? How to sign?</a></div><div class="toc-item" data-indent="1"><a href="#808d1078-609f-4509-ab63-f7a873482b37">Request the superapp's payment API</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

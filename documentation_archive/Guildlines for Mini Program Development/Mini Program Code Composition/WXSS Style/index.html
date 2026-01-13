@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140300112461799424">Mini Program Introduction and Development Environment</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650633358700544">Mini Program Code Composition</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650708099002368">JSON Configuration</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650712210567168">WXML Template</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650711081668608">WXSS Style</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650710411628544">JavaScript</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103128457867264">Guidance</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103130669314048">Framework</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429748174848">Components</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249430026047488">API</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/166118954885279744">Server Backend</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103375157374976">JS SDK</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103378590154752">Base Library</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070469815316480">IDE Operation Instructions</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">WXSS Style</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WX Style Sheets (WXSS) is a style language used to describe the style of WXML component styles. </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WXSS is similar to CSS in Web development. In order to be more suitable for mini program development, WXSS has been extended and modified based on CSS.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="7b01a523-1797-49c0-937d-eaacaf851dcb"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">File composition</span></span></span></h2></div><div class="element image tse-level-1" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="605" data-height="416" style="width: 605px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/cbbab4a6d995f97a.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Project common style: The </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">app.wxss</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> in the root directory is the project common style and will be injected into every page of mini programs. Page style: A WXSS file with the same name and at the same level as the page registered with app.json. In the above example, </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">pages/rpx/index</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> is registered and the file </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">pages/rpx/index.wxss</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> is the style for page </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">pages/rpx/index.wxml</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">. </span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Other styles: Other styles can be referenced by project common styles and page styles. For referencing methods, see </span></span></span><a class="ref" href="140650711081668608#WXSS reference" target="_self" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WXSS Reference</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> section in this document.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Unlike web development, you don't need to optimize the number of style files requested for mini program development. You just focus on the code organization. Style files will go through compilation optimization and detailed compilation will be introduced later. </span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="887cdeab-c1eb-4041-8586-10b2f8174e78"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Dimension unit</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">In WXSS, the rpx (responsive pixel) was introduced. You can use this to adapt to different screen width to make development easier.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For example, if px is used, a page will have too much white space for the same element displayed under different screen width.</span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="640" data-height="497" style="width: 640px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/f57a0f7d697ace1e.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The following shows that the rpx is used: </span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="618" data-height="465" style="width: 618px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/4c7c962b24f9d69c.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">After the mini program code is compiled, rpx will be converted to px. The conversion uses 375 physical pixels as a standard, which means 1 rpx = 1 px on a screen with 375 physical pixels width.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For example, on iPhone 6, the screen width is 375 px, and there are 750 physical pixels in total, then 1 rpx = 375 / 750 physical pixels = 0.5 px.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="WXSS reference"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WXSS reference</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">In CSS, developers can reference another style file like this: @import url ('./ test_0.css')</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This does not merge test_0.css into index.css on the request, which means that when index.css is requested, there will be an additional request for test_0.css.</span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="634" data-height="302" style="width: 634px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/2b7cdf88c21379b6.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">In the mini program, we can still implement style reference in a way as shown below:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">@import './test_0.wxss'</span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Since WXSS will be compiled and packaged into the object file, users only need to download it once. And there will be no redundant file requests due to style references during usage.</span></span></span></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="d353c258-cf54-4ee2-b827-903325ed3753"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Inline style</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WXSS inline style is consistent with that in Web development:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;!--index.wxml--&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;!--Inline style--&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;view style="color: red; font-size: 48rpx"&gt;&lt;/view&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></pre></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Mini programs support dynamically updating inline styles: </span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;!--index.wxml--&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;!-- Dynamically changing inline styles--&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;!--</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">{</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  eleColor: 'red',</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  eleFontsize: '48rpx'</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">--&gt;</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">&lt;view style="color: {{eleColor}}; font-size: {{eleFontsize}}"&gt;&lt;/view&gt;</span></span></span></div></pre></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="40a7bbd1-b6e6-4fd7-9361-5f094db11acf"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selectors</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The following selectors are supported:  </span></span></span></div><div class="table-container readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="21%"><col width="9%"><col width="13%"><col width="57%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Type</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selector</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Example</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">class   selector</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.class</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.intro</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects all components with class   = "intro"</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">ID   selector</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">#id</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">#firstname</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects the components with id =   "firstname"</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">element   selector</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">element</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view checkbox</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects `view` components of all   documents and all `checkbox` components</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">pseudo-element   selector</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">::after</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view::after</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Insert content after the `view`   component</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">pseudo-element   selector</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">::before</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view::before</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Insert content before the `view`   component</span></span></span></div></td></tr></tbody></table></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The priority of WXSS is similar to that of CSS, with weights as shown below:</span></span></span></div><div class="element image" data-slate-node="element" data-slate-void="true"><div contenteditable="false" class="image-inner"><figure class="image-figure read-only"><div class="image-container" data-width="677" data-height="265" style="width: 677px;"><div class="rc-image image-with-preview"><img alt="" class="rc-image-img" src="https://tcmpp.qq.com/resources/images/3465bf3fe2c70c01.png" style=""></div></div></figure></div><div data-slate-spacer="true" style="height: 0px; color: transparent; outline: none; position: absolute;"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="z" data-slate-length="0">﻿</span></span></span></div></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The higher the weight, the higher the priority. The style set later takes precedence over the style set earlier, given the same priority.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The priority weights of WXSS selectors:</span></span></span></div><div data-slate-node="element" class="code-block-wrap"><div contenteditable="false" class="code-block-toolbar"><div class="code-block-toolbar__item"><div class="code-block-toolbar__btn"><div class="code-block-toolbar__icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M11 14.75C11.4142 14.75 11.75 14.4142 11.75 14V11.75H14C14.4142 11.75 14.75 11.4142 14.75 11V2C14.75 1.58579 14.4142 1.25 14 1.25H5C4.58579 1.25 4.25 1.58579 4.25 2V4.25H2C1.58579 4.25 1.25 4.58579 1.25 5V14C1.25 14.4142 1.58579 14.75 2 14.75H11ZM5.75 4.25V2.75H13.25V10.25H11.75V5C11.75 4.58579 11.4142 4.25 11 4.25H5.75ZM5 5.75H2.75V13.25H10.25V5.75H5Z" fill-rule="evenodd" clip-rule="evenodd"></path></svg></div></div></div></div><div><pre class="language-plaintext code-block"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view{ // Weight is 1</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  color: blue</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.ele{ // Weight is 10</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  color: red</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">#ele{ // Weight is 100</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  color: pink</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view#ele{ //Weight 1 + 100 = 101, highest priority, and element color is orange</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  color: orange</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">view.ele{ // Weight is 1 + 10 = 11</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">  color: green</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">}</span></span></span></div></pre></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="50c3288f-2fd5-49c0-bbf0-7d4b6deb450c"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Official style library</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">To ease the workload for developers, we provide the WeUI.wxss basic style library.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">WeUI is a UI library designed by our official design team specifically for mini programs, ensuring a more consistent user experience. It includes various native widgets, including button, cell, dialog, progress, toast, article, action sheet, and icon.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#7b01a523-1797-49c0-937d-eaacaf851dcb">File composition</a></div><div class="toc-item" data-indent="0"><a href="#887cdeab-c1eb-4041-8586-10b2f8174e78">Dimension unit</a></div><div class="toc-item" data-indent="0"><a href="#WXSS reference">WXSS reference</a></div><div class="toc-item" data-indent="0"><a href="#d353c258-cf54-4ee2-b827-903325ed3753">Inline style</a></div><div class="toc-item" data-indent="0"><a href="#40a7bbd1-b6e6-4fd7-9361-5f094db11acf">Selectors</a></div><div class="toc-item" data-indent="0"><a href="#50c3288f-2fd5-49c0-bbf0-7d4b6deb450c">Official style library</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

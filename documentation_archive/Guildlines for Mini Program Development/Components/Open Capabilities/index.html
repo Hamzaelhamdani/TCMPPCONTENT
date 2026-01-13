@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><link rel="icon" type="image/svg+xml" href="https://tcmpp.qq.com/assets/favicon-cc1ba1e2.ico"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tencent Cloud</title><script type="module" crossorigin="" src="https://tcmpp.qq.com/assets/index-37e12ef8.js"></script><link rel="stylesheet" href="https://tcmpp.qq.com/assets/index-3a683043.css">
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    
+    <style>
+        /* Better content rendering */
+        body {
+            background: #f8f9fa !important;
+        }
+        
+        .article, .doc-content, main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        /* Headers */
+        h1, h2, h3, h4, h5, h6 {
+            color: #2c3e50;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        
+        h1 { font-size: 32px; border-bottom: 2px solid #0066cc; padding-bottom: 12px; }
+        h2 { font-size: 26px; border-bottom: 1px solid #e1e4e8; padding-bottom: 8px; }
+        h3 { font-size: 22px; }
+        h4 { font-size: 18px; }
+        
+        /* Paragraphs */
+        p, div[data-slate-node="element"] {
+            line-height: 1.8;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        /* Code blocks */
+        pre, .code-block {
+            background: #2d2d2d !important;
+            color: #f8f8f2 !important;
+            padding: 20px !important;
+            border-radius: 8px !important;
+            overflow-x: auto !important;
+            margin: 20px 0 !important;
+            font-family: 'Courier New', Consolas, Monaco, monospace !important;
+            font-size: 14px !important;
+            line-height: 1.6 !important;
+        }
+        
+        /* Inline code */
+        code {
+            background: #f6f8fa;
+            color: #d73a49;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', Consolas, Monaco, monospace;
+            font-size: 13px;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f8f8f2;
+            padding: 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            background: white;
+        }
+        
+        th, td {
+            border: 1px solid #dfe2e5;
+            padding: 12px 16px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f6f8fa;
+            font-weight: 600;
+            color: #24292e;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        /* Images */
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            display: block;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        /* Links */
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #0066cc;
+        }
+        
+        /* Lists */
+        ul, ol {
+            margin: 16px 0;
+            padding-left: 32px;
+        }
+        
+        li {
+            margin: 8px 0;
+            line-height: 1.8;
+        }
+        
+        /* Blockquotes */
+        blockquote {
+            border-left: 4px solid #0066cc;
+            padding-left: 20px;
+            margin: 20px 0;
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Copy button styling */
+        .code-block-toolbar {
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            padding: 8px;
+        }
+        
+        .code-block-toolbar__btn {
+            background: rgba(255,255,255,0.1);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            color: #ccc;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .code-block-toolbar__btn:hover {
+            background: rgba(255,255,255,0.2);
+        }
+        
+        /* Rich text editor content */
+        .tea-editable {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* Remove extra margins */
+        .tea-editable > div:first-child {
+            margin-top: 0;
+        }
+        
+        .tea-editable > div:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Anchor links */
+        .anchor-element h2::before,
+        .anchor-element h3::before {
+            content: "# ";
+            color: #0066cc;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .anchor-element h2:hover::before,
+        .anchor-element h3:hover::before {
+            opacity: 1;
+        }
+    </style>
+    </head><body><div id="app-root"><div class="layout"><header class="header"><div class="header-title">TCSAS_Doc_EN</div></header><div class="body"><div class="doc-sidebar expanded"><nav><div class="tea-tree tea-tree--full-line"><ul><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433389879296">Release Notes and Announcements</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249433337450496">Product Introduction</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070593540198400">Introduction to Platform Functions</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249432494395392">Guidelines for Code Integration</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103102021287936">Guildlines for Mini Program Development</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140300112461799424">Mini Program Introduction and Development Environment</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/140650633358700544">Mini Program Code Composition</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103128457867264">Guidance</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103130669314048">Framework</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowdown" role="img" aria-label="arrowdown"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429748174848">Components</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249430010318848">Component Overview</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429996687360">Native Components</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429968375808">View Container</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429946355712">Fundamentals</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429897072640">Map Component</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429853032448">Media Component</a></span></div></div></li><li class="tea-tree__node leaf is-selected"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429838352384">Open Capabilities</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429823672320">Canvas</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429807943680">Navigation Component</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249429760757760">Form Component</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/131249430026047488">API</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/166118954885279744">Server Backend</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103375157374976">JS SDK</a></span></div></div></li><li class="tea-tree__node"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><a class="tea-tree__switcher"><i class="tea-icon tea-icon-arrowright" role="img" aria-label="arrowright"></i></a><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/147103378590154752">Base Library</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><span class="tea-tree__space"></span><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/156070469815316480">IDE Operation Instructions</a></span></div></div></li><li class="tea-tree__node leaf"><div class="tea-tree__node-content" style="cursor: pointer;"><div class="tea-tree__switcher"></div><div class="tea-tree__label"><span class="tea-tree__label-title"><a href="/188232035476922368">TCMPP OpenAPI Documentation</a></span></div></div></li></ul></div></nav></div><div class="doc-content"><div class="article-wrapper"><div class="article"><main><h1 class="article-title">Open Capabilities</h1><div class="tea-editable rich-editable tse-editable" data-slate-editor="true" data-slate-node="value" contenteditable="false" zindex="-1" style="position: relative; outline: none; white-space: pre-wrap; overflow-wrap: break-word;"><div class="anchor-element"><h2 data-slate-node="element" class="" id="1db9d64a-c8a7-4f35-a869-60469478e09f"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">ad</span></span></span></h2></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Feature description:</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Banner ad.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Parameter and description:</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The prerequisite for using the mini program ad feature is that </span></span></span><a class="ref" href="172447417643851776" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">commercialization</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true"> permissions have been enabled.</span></span></span></span></div><div class="table-container tse-level-1 readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="15%"><col width="16%"><col width="9%"><col width="60%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Property</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Type</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Default value</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">unit-id</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">string</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Ad unit ID, which can be created in the ad module of the console. Required.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">bindload</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Callback for successful ad load.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">binderror</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Callback for ad load failure, event.detail = {errCode: 1002}</span></span></span></div></td></tr></tbody></table></div></div><div class="tse-level-1" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Error code</span></b></span></span></div><div class="tse-level-1" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Error codes are obtained from the error information. During debugging, you can capture error details via exception returns. You can add appropriate monitoring information to assist in troubleshooting issues in the live environment.</span></span></span></div><div class="table-container tse-level-1 readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="11%"><col width="22%"><col width="67%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Error code</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Reason</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1000</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Failed to call the backend API</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This error is not caused by the developer.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1001</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Parameter error</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Incorrect usage.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1002</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Invalid ad unit</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Incorrect ad unit ID spelling or accidental use of another app's ad unit ID.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1003</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Internal error</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">This error is not caused by the developer.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1004</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">No suitable ad</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Ads do not appear every time; this time it might not appear because there are no ads that match the user's preferences.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">1010</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Ad feature disabled</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The ad feature has been disabled.</span></span></span></div></td></tr></tbody></table></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="web-view"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">web-view</span></span></span></h2></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Feature description:</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">A container that hosts the HTML5-based web pages. It will automatically fill the mini program page.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Parameter and description:</span></b></span></span></span></div><div class="table-container tse-level-1 readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="15%"><col width="16%"><col width="9%"><col width="60%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Property</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Type</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Default value</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">src</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">string</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The URL of the HTML5-based web page that the web-view component points to. Configure the HTML5-based web page domain in the mini program management backend.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When loading an offline HTML5-based web page, the src should start with file:// or / (pointing to an HTML page, e.g., file://xxx/index.html). You need to configure the staticPath property (an array of strings) in app.json, e.g. ["xxx"].</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">use-web-title</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">boolean</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">true</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The title of the navigation bar of the page where the web-view component is located, whether or not to display the title of the H5 page.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">bindmessage</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Triggered when the HTML5-based web page uses the wx.miniProgram.postMessage to send a message to the mini program. This occurs during back navigation, component destruction, or sharing. e.detail = { data }, where data is an array of parameters from multiple postMessage calls.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">bindload</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Triggered when the HTML5-based web page is loaded successfully. e.detail = { src }</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">binderror</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Triggered when the HTML5-based web page fails to load. e.detail = { url, fullUrl }, where fullUrl is the complete URL that failed to load.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">bindevent</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">eventhandler</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">-</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Triggered when the HTML5-based web page uses the wx.miniProgram.sendWebviewEvent to send a message to the mini program. e.detail = { data }, where data is the parameter from sendWebviewEvent.</span></span></span></div></td></tr></tbody></table></div></div><div class="tse-hint alert tse-level-1" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: rgb(4, 200, 220);"><span data-slate-string="true">Notes:</span></span></b></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The iframe domain within the HTML5-based web page must also be configured as the allowed domain.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">you can click the debug button on the &lt;web-view&gt; component to open debugging for the &lt;web-view&gt; component in the mini program IDE.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Each HTML5-based web page can only have one &lt;web-view&gt;. It will automatically fill the entire page and cover other components.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Communication between the web page in &lt;web-view&gt; and the mini program is not supported except for the APIs provided by JSSDK.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Avoid using special characters (except a-z,A-Z, 0-9) in the URL, as it may cause a white screen issue on iOS. It is recommended to use encodeURIComponent to escape the URL parameters.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">For details, see  </span></span></span><a class="ref" href="147108258790129664" target="_blank" data-slate-node="element" data-slate-inline="true"><span contenteditable="false"></span><span class="content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">JSSDK API description</span></span></span></span><span contenteditable="false"></span></a><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">The priority of the navigation bar title on the page containing the &lt;web-view&gt; component is as follows:</span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">&lt;title&gt;&lt;/title&gt;</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(HTML5 with title configured and use-web-title is true) &gt; </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">navigationBarTitleText</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(page.json)&gt; </span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><code><span data-slate-string="true">navigationBarTitleText</span></code></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">(app.json)</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">When specifying the static resource address for src, it must start with file:// or / and point to a specific HTML page. The static resources must be located in the root directory of the mini program. Additionally, you need to configure the staticPath property in app.json (an array of strings representing the directory names of the static resources). Multiple static resources can be configured, but they are only supported within the main package. When uploading the mini program, all static resources are uploaded together with the mini program, and the total size must not exceed the size limit for the entire package.</span></span></span></span></div></div><div class="anchor-element"><h2 data-slate-node="element" class="" id="722fdd71-6367-4052-92f8-4ece2ff64384"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Authorization</span></span></span></h2></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Some APIs require user consent before they can be called. These APIs are divided into multiple scopes based on their usage range. Users can choose to authorize a specific scope, and once authorized, all APIs within that scope can be used directly.</span></span></span></div><div class="tse-hint info" data-slate-node="element"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">When calling such APIs</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span style="color: inherit;"><span data-slate-string="true">:</span></span></b></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">If the user has neither accepted nor declined this permission, a pop-up will appear asking for their consent. The API can only be called if the user agrees.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">If the user has already granted permission, the APIs can be called directly.</span></span></span></span></div><div data-slate-node="element" class="tse-markdown-ul"><span contenteditable="false" class="tse-ul-symbol"></span><span class="tse-ul-content"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">If the user has rejected authorization, no pop-up will appear, and the API will immediately trigger the fail callback.</span></span></span><span data-slate-node="text"><span data-slate-leaf="true"><b><span data-slate-string="true">Developers should ensure their applications handle scenarios where the user has denied permission</span></b></span></span><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">.</span></span></span></span></div></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="f460dfbf-6a09-4043-880c-700a7526a24d"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Get user authorization status</span></span></span></h4></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developers can get the user's current authorization status using wx.getSetting.</span></span></span></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="68868039-cc31-48d7-9c83-bb44bd89ff34"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Open the settings page</span></span></span></h4></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Users can control the authorization status of the mini program in the settings page (accessible via the "..." menu in the top right corner).</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developers can call wx.openSetting to open the settings page and guide users to enable the authorization.</span></span></span></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="67a9da40-81c1-4d91-8208-36e05d12dd89"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Initiate an authorization request in advance</span></span></span></h4></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Developers can use wx.authorize to initiate authorization requests to users before calling the APIs that require authorization.</span></span></span></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="7c868da0-9eb7-4405-84f0-0214ea3c9c40"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Scope list</span></span></span></h4></div><div class="table-container readonly"><div class="table-inner"><table data-slate-node="element" class="readonly fixed"><colgroup contenteditable="false"><col width="33.33%"><col width="33.33%"><col width="33.34%"></colgroup><tbody><tr data-slate-node="element" class=""><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Scope</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">APIs</span></span></span></div></td><td data-slate-node="element" class="is-header selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Description</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.userinfo</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.getUserInfo</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">User information.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.userLocation</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.getLocation、wx.startLocationUpdate、wx.startLocationUpdateBackground</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Gets geographic location information.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.userFuzzyLocation</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.getFuzzyLocation</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Gets approximate geographic location information.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.record</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">live-pusher component or wx.startRecord, wx.operateRecorder</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Live streaming or recording.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.camera</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Camera component</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Camera component.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.addPhoneCalendar</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.addPhoneCalendar</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Adds logs.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.writePhotosAlbum</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.saveImageToPhotosAlbum</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Saves images to an album.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.bluetooth</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.openBluetoothAdapter</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Bluetooth.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.chooseImage</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.chooseImage</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects images in the album.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.chooseVideo</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.chooseVideo</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects videos in the album.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.chooseMedia</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.chooseMedia</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Selects images or videos from the album.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.makeMedia</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.makeMedia</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Takes photos or videos.</span></span></span></div></td></tr><tr data-slate-node="element" class=""><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">scope.addPhoneContact</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">wx.addPhoneContact、wx.chooseContact</span></span></span></div></td><td data-slate-node="element" class="selectable-area"><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Adds/selects contacts.</span></span></span></div></td></tr></tbody></table></div></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="b4e85082-81bf-4616-b401-6d1081a7a65c"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Authorization validity</span></span></span></h4></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Once a user explicitly agrees to or rejects an authorization, the authorization status is recorded locally on the client until the mini program is deleted.</span></span></span></div><div class="anchor-element"><h4 data-slate-node="element" class="" id="e7f5b132-fa15-4c1e-b8de-4769da070909"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Practice guide</span></span></span></h4></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-string="true">Request authorization from the user only when you actually need to use the authorized API. Clearly explain the reason for needing the functionality in the authorization request.</span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div><div class="" data-slate-node="element"><span data-slate-node="text"><span data-slate-leaf="true"><span data-slate-zero-width="n" data-slate-length="0">﻿<br></span></span></span></div></div></main></div><aside><div class="outline"><div class="outline-title">本页目录</div><div class="outline-body"><div class="toc-item" data-indent="0"><a href="#1db9d64a-c8a7-4f35-a869-60469478e09f">ad</a></div><div class="toc-item" data-indent="0"><a href="#web-view">web-view</a></div><div class="toc-item" data-indent="0"><a href="#722fdd71-6367-4052-92f8-4ece2ff64384">Authorization</a></div></div></div><div class="outline-collapse-handler"><i class="tea-icon tea-icon-close" role="img" aria-label="close"></i></div></aside></div></div></div></div></div><script>window.TwriteSiteConfig = {"route":{"basename":"/"},"provider":"static","hideDefaultHeader":false,"project":{"projectId":"131249428434309120","projectName":"TCSAS_Doc_EN"}};</script></body></html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenue - TCMPP Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .welcome-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .welcome-logo {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px;
+            background: white;
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .welcome-logo svg {
+            width: 80px;
+            height: 80px;
+        }
+        
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 24px;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .stat-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .stat-card h3 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        
+        .stat-card p {
+            font-size: 16px;
+            opacity: 0.8;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+            text-align: left;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .feature-card h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature-card p {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 15px 40px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 18px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .version-info {
+            margin-top: 50px;
+            opacity: 0.7;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <div class="welcome-logo">
+            <svg viewBox="0 0 100 100">
+                <defs>
+                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <rect width="100" height="100" rx="20" fill="url(#grad1)"/>
+                <path d="M25 37.5 L50 25 L75 37.5 L50 50 Z M25 62.5 L50 50 L75 62.5 L50 75 Z" fill="white"/>
+            </svg>
+        </div>
+        
+        <h1>🎓 Bienvenue sur TCMPP Documentation</h1>
+        <p class="subtitle">Plateforme Interactive de Formation et Documentation</p>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>398</h3>
+                <p>Modules de Formation</p>
+            </div>
+            <div class="stat-card">
+                <h3>88.7%</h3>
+                <p>Contenu Complet</p>
+            </div>
+            <div class="stat-card">
+                <h3>6</h3>
+                <p>Sections Principales</p>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature-card">
+                <h4>📚 Arborescence Complète</h4>
+                <p>Naviguez facilement dans toute la documentation avec une vue hiérarchique claire et intuitive.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🔍 Recherche Rapide</h4>
+                <p>Trouvez instantanément n'importe quel module avec la recherche intelligente intégrée.</p>
+            </div>
+            <div class="feature-card">
+                <h4>✅ Statut des Modules</h4>
+                <p>Visualisez immédiatement l'état de completion de chaque module grâce aux indicateurs de couleur.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🎯 Navigation Intuitive</h4>
+                <p>Utilisez les raccourcis clavier et les contrôles intuitifs pour une navigation efficace.</p>
+            </div>
+        </div>
+        
+        <div style="margin-top: 50px;">
+            <h3 style="margin-bottom: 20px;">🚀 Comment Commencer ?</h3>
+            <p style="margin-bottom: 30px; opacity: 0.9; line-height: 1.8;">
+                Utilisez le menu latéral pour explorer les différentes sections.<br>
+                Cliquez sur n'importe quel module pour voir son contenu détaillé.<br>
+                Les indicateurs colorés vous montrent le statut: 🟢 Complet • 🟡 Partiel • 🔴 Vide
+            </p>
+        </div>
+        
+        <div style="margin-top: 40px; padding: 25px; background: rgba(255,255,255,0.1); border-radius: 15px; border: 1px solid rgba(255,255,255,0.2);">
+            <h4 style="margin-bottom: 15px;">⌨️ Raccourcis Clavier</h4>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; text-align: left;">
+                <div><strong>Ctrl + F</strong> : Rechercher</div>
+                <div><strong>Ctrl + B</strong> : Basculer le menu</div>
+                <div><strong>⊕ / ⊖</strong> : Développer/Réduire tout</div>
+            </div>
+        </div>
+        
+        <div class="version-info">
+            <p>TCMPP Documentation Platform v1.0</p>
+            <p>Généré le: <span id="generatedDate"></span></p>
+        </div>
+    </div>
+    
+    <script>
+        // Display generation date
+        document.getElementById('generatedDate').textContent = new Date().toLocaleDateString('fr-FR', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+    </script>
+</body>
+</html>

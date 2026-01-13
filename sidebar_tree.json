@@ -1,0 +1,2057 @@
+[
+  {
+    "title": "Release Notes and Announcements",
+    "href": "/131249433389879296",
+    "children": [
+      {
+        "title": "Announcement: Tencent Cloud Mini Program Platform Renamed to Tencent Cloud Super App as a Service on January 2, 2025",
+        "href": "/170207084905058304",
+        "children": []
+      },
+      {
+        "title": "Android SDK Updates",
+        "href": "/148343443856576512",
+        "children": []
+      },
+      {
+        "title": "iOS SDK Updates",
+        "href": "/148978317151875072",
+        "children": []
+      },
+      {
+        "title": "Flutter SDK Updates",
+        "href": "/151713848071868416",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "Product Introduction",
+    "href": "/131249433337450496",
+    "children": [
+      {
+        "title": "Overview",
+        "href": "/131249433376247808",
+        "children": []
+      },
+      {
+        "title": "Strengths",
+        "href": "/131249433362616320",
+        "children": []
+      },
+      {
+        "title": "Use Cases",
+        "href": "/131249433350033408",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "Introduction to Platform Functions",
+    "href": "/156070593540198400",
+    "children": [
+      {
+        "title": "Role and User Permission Management",
+        "href": "/156070625277022208",
+        "children": []
+      },
+      {
+        "title": "Mini Program Release",
+        "href": "/156070625244516352",
+        "children": []
+      },
+      {
+        "title": "Application Management",
+        "href": "/156070625213059072",
+        "children": []
+      },
+      {
+        "title": "Platform management（1.7）",
+        "href": "/156070625182650368",
+        "children": []
+      },
+      {
+        "title": "User Management",
+        "href": "/156070625151193088",
+        "children": []
+      },
+      {
+        "title": "Team Management",
+        "href": "/156070625119735808",
+        "children": []
+      },
+      {
+        "title": "Operations Management",
+        "href": "/156070625087229952",
+        "children": []
+      },
+      {
+        "title": "Mini Program Code Hardening",
+        "href": "/164312928487301120",
+        "children": []
+      },
+      {
+        "title": "Mini Program Content Moderation",
+        "href": "/164312928432775168",
+        "children": []
+      },
+      {
+        "title": "Security Center",
+        "href": "/179445510983241728",
+        "children": [
+          {
+            "title": "Multi-Factor Authentication",
+            "href": "/179445527912853504",
+            "children": []
+          },
+          {
+            "title": "Password Policy Management",
+            "href": "/179445527662243840",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "Email Management",
+        "href": "/179445510890967040",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "Guidelines for Code Integration",
+    "href": "/131249432494395392",
+    "children": [
+      {
+        "title": "Get Demo and SDK",
+        "href": "/140298535359713280",
+        "children": []
+      },
+      {
+        "title": "Android",
+        "href": "/148343340634607616",
+        "children": [
+          {
+            "title": "Android SDK Description",
+            "href": "/148345108060983296",
+            "children": [
+              {
+                "title": "SDK Introduction",
+                "href": "/148345141073313792",
+                "children": []
+              },
+              {
+                "title": "SDK Integration",
+                "href": "/148345153190645760",
+                "children": []
+              },
+              {
+                "title": "SDK Integration FAQs",
+                "href": "/148345157331988480",
+                "children": [
+                  {
+                    "title": "Common Build Issues",
+                    "href": "/185855777004609536",
+                    "children": []
+                  },
+                  {
+                    "title": "Common Runtime Issues",
+                    "href": "/185855951059763200",
+                    "children": []
+                  },
+                  {
+                    "title": "Dynamic Feature Integration Guide",
+                    "href": "/185855957112078336",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Android API",
+            "href": "/148343436158447616",
+            "children": [
+              {
+                "title": "Mini Program Management APIs",
+                "href": "/148343429783490560",
+                "children": [
+                  {
+                    "title": "Opening a Mini Program",
+                    "href": "/148349375446536192",
+                    "children": []
+                  },
+                  {
+                    "title": "Closing Mini Programs",
+                    "href": "/148349379304247296",
+                    "children": []
+                  },
+                  {
+                    "title": "Deleting Mini Programs",
+                    "href": "/148344692212371456",
+                    "children": []
+                  },
+                  {
+                    "title": "Searching Mini Programs",
+                    "href": "/148349383319416832",
+                    "children": []
+                  },
+                  {
+                    "title": "Getting the List of Recently Accessed Mini Programs",
+                    "href": "/148349385376018432",
+                    "children": []
+                  },
+                  {
+                    "title": "Pre-Downloading Mini Program Package",
+                    "href": "/148349386876186624",
+                    "children": []
+                  },
+                  {
+                    "title": "Multi-Process Interaction",
+                    "href": "/148349388920205312",
+                    "children": []
+                  },
+                  {
+                    "title": "Return to the Mini Program",
+                    "href": "/186426218931695616",
+                    "children": []
+                  },
+                  {
+                    "title": "Cache Management",
+                    "href": "/181888075724226560",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Mini Program File Management",
+                "href": "/148343434468831232",
+                "children": []
+              },
+              {
+                "title": "Custom Mini Program Capabilities",
+                "href": "/148346497461944320",
+                "children": [
+                  {
+                    "title": "Custom Mini Program APIs",
+                    "href": "/148346538271633408",
+                    "children": []
+                  },
+                  {
+                    "title": "Custom API Example",
+                    "href": "/148348443288686592",
+                    "children": []
+                  },
+                  {
+                    "title": "Custom Mini Program View Components",
+                    "href": "/148348444736237568",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Custom SDK Capabilities",
+                "href": "/148346732938559488",
+                "children": [
+                  {
+                    "title": "Customize UI",
+                    "href": "/181509620771958784",
+                    "children": [
+                      {
+                        "title": "Mini Program Navigation Bar Icons",
+                        "href": "/181509673915404288",
+                        "children": []
+                      },
+                      {
+                        "title": "Mini Program Loading Page",
+                        "href": "/181509759370174464",
+                        "children": []
+                      },
+                      {
+                        "title": "Mini Program Authorization Pop-Up",
+                        "href": "/181509783087738880",
+                        "children": []
+                      },
+                      {
+                        "title": "Web-View Component Progress Bar",
+                        "href": "/181509815994150912",
+                        "children": []
+                      },
+                      {
+                        "title": "Generic Dialog",
+                        "href": "/181509876478144512",
+                        "children": []
+                      },
+                      {
+                        "title": "ActionSheet",
+                        "href": "/185856209306988544",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Mini Program SDK APIs",
+                    "href": "/181509933959479296",
+                    "children": [
+                      {
+                        "title": "Introduction",
+                        "href": "/181509958819672064",
+                        "children": []
+                      },
+                      {
+                        "title": "Superapp Information",
+                        "href": "/181509981533999104",
+                        "children": []
+                      },
+                      {
+                        "title": "Capsule Button Event Listener",
+                        "href": "/181510154250702848",
+                        "children": [
+                          {
+                            "title": "Close Button",
+                            "href": "/181510189498585088",
+                            "children": []
+                          },
+                          {
+                            "title": "More Button",
+                            "href": "/181510218239004672",
+                            "children": []
+                          },
+                          {
+                            "title": "Extension Button List for the More Menu",
+                            "href": "/181510247357345792",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Image Loading API",
+                        "href": "/181510281878720512",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Image Selection",
+                        "href": "/181510317789179904",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Image Preview",
+                        "href": "/181510347285590016",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize the QR Code Scanning API",
+                        "href": "/181510395059793920",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Virtual Domain",
+                        "href": "/181510423229235200",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize UserAgent",
+                        "href": "/181510460419190784",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Mini Program Cache Size",
+                        "href": "/181897397519405056",
+                        "children": []
+                      },
+                      {
+                        "title": "Listen to Mini Program Lifecycle",
+                        "href": "/181510537314390016",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize the Base Library Update Strategy",
+                        "href": "/181510569766187008",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Storage Path for Saving Files in the Mini Program",
+                        "href": "/181510609994252288",
+                        "children": []
+                      },
+                      {
+                        "title": "Special URL Handling in the web-view Component",
+                        "href": "/181510642753949696",
+                        "children": []
+                      },
+                      {
+                        "title": "Screenshot, Screen Recording Events, and Adding Watermarks",
+                        "href": "/181510676049993728",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the Current Language",
+                        "href": "/181510706376888320",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Custom Sharing Capabilities",
+                    "href": "/148361875019812864",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize User Attributes",
+                    "href": "/181510864116293632",
+                    "children": [
+                      {
+                        "title": "Set the User ID",
+                        "href": "/181510902454308864",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the User Profile Photo",
+                        "href": "/181511004955635712",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the User Nickname",
+                        "href": "/181511029627138048",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Log and Event Reporting",
+                    "href": "/181511087231070208",
+                    "children": [
+                      {
+                        "title": "SDK Runtime Log Output",
+                        "href": "/181511139503808512",
+                        "children": []
+                      },
+                      {
+                        "title": "Event Reporting",
+                        "href": "/181511172336234496",
+                        "children": []
+                      },
+                      {
+                        "title": "Real-Time Log Reporting",
+                        "href": "/181511203162681344",
+                        "children": []
+                      },
+                      {
+                        "title": "Internal Log Reporting",
+                        "href": "/181511282305531904",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Custom Authorization List",
+                    "href": "/148361880884670464",
+                    "children": []
+                  },
+                  {
+                    "title": "Custom Permission Requests",
+                    "href": "/148361882215657472",
+                    "children": []
+                  },
+                  {
+                    "title": "Open APIs",
+                    "href": "/148361884701487104",
+                    "children": []
+                  },
+                  {
+                    "title": "Others",
+                    "href": "/152806064623656960",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "API Description",
+                "href": "/148346576954490880",
+                "children": []
+              },
+              {
+                "title": "Extension SDK",
+                "href": "/148343432210558976",
+                "children": []
+              },
+              {
+                "title": "Preconfigure Offline Mini Programs",
+                "href": "/148346582878400512",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Android SDK Description",
+            "href": "/148343438850846720",
+            "children": []
+          },
+          {
+            "title": "Android FAQs",
+            "href": "/148343437345435648",
+            "children": []
+          },
+          {
+            "title": "Android Error Codes",
+            "href": "/148343440127692800",
+            "children": []
+          },
+          {
+            "title": "Android Privacy Compliance",
+            "href": "/173094359491416064",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "iOS",
+        "href": "/148908496988827648",
+        "children": [
+          {
+            "title": "iOS SDK Description",
+            "href": "/148913440417611776",
+            "children": [
+              {
+                "title": "SDK Introduction",
+                "href": "/148913143686459392",
+                "children": []
+              },
+              {
+                "title": "SDK Quick Integration",
+                "href": "/148913516627914752",
+                "children": []
+              },
+              {
+                "title": "SDK Integration FAQs",
+                "href": "/148913514433654784",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "iOS API",
+            "href": "/148913119900233728",
+            "children": [
+              {
+                "title": "Mini Program Management APIs",
+                "href": "/148916907756580864",
+                "children": [
+                  {
+                    "title": "Open a Mini Program",
+                    "href": "/148976730680233984",
+                    "children": []
+                  },
+                  {
+                    "title": "Closing Mini Programs",
+                    "href": "/148976735573159936",
+                    "children": []
+                  },
+                  {
+                    "title": "Deleting Mini Programs",
+                    "href": "/148977101886697472",
+                    "children": []
+                  },
+                  {
+                    "title": "Searching Mini Programs",
+                    "href": "/148919781410566144",
+                    "children": []
+                  },
+                  {
+                    "title": "Getting Recently Accessed Mini Program List and Information",
+                    "href": "/148976737346301952",
+                    "children": []
+                  },
+                  {
+                    "title": "Pre-Downloading Mini Programs",
+                    "href": "/148976738609754112",
+                    "children": []
+                  },
+                  {
+                    "title": "Cache Management",
+                    "href": "/182069901006135296",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Mini Program File Management",
+                "href": "/148915048142487552",
+                "children": []
+              },
+              {
+                "title": "Customize Mini Program Capabilities",
+                "href": "/148915727312523264",
+                "children": [
+                  {
+                    "title": "Custom Mini Program APIs",
+                    "href": "/148915758418718720",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize Mini Program View Components",
+                    "href": "/148915992672497664",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Customize SDK Capabilities",
+                "href": "/148914808699203584",
+                "children": [
+                  {
+                    "title": "Introduction",
+                    "href": "/148918098307485696",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize UI",
+                    "href": "/181505301457313792",
+                    "children": [
+                      {
+                        "title": "Mini Program Navigation Bar Icons",
+                        "href": "/181505613267578880",
+                        "children": []
+                      },
+                      {
+                        "title": "Mini Program Loading Page",
+                        "href": "/181505790983901184",
+                        "children": []
+                      },
+                      {
+                        "title": "Mini Program Authorization Popup",
+                        "href": "/181505823109173248",
+                        "children": []
+                      },
+                      {
+                        "title": "Mini Program Internal UI Views",
+                        "href": "/181505851789824000",
+                        "children": [
+                          {
+                            "title": "Loading",
+                            "href": "/181505885332566016",
+                            "children": []
+                          },
+                          {
+                            "title": "Toast",
+                            "href": "/181505957434855424",
+                            "children": []
+                          },
+                          {
+                            "title": "ActionSheet",
+                            "href": "/181505986219208704",
+                            "children": []
+                          },
+                          {
+                            "title": "Modal",
+                            "href": "/181506006629330944",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Web-View Component Progress Bar",
+                        "href": "/181506027440984064",
+                        "children": []
+                      },
+                      {
+                        "title": "Set Mini Program Transition Animation",
+                        "href": "/181506064755453952",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Mini Program SDK APIs",
+                    "href": "/181507710418972672",
+                    "children": [
+                      {
+                        "title": "Superapp Information",
+                        "href": "/181507761925099520",
+                        "children": [
+                          {
+                            "title": "Superapp Name",
+                            "href": "/181507808858820608",
+                            "children": []
+                          },
+                          {
+                            "title": "Superapp Version",
+                            "href": "/181507835606331392",
+                            "children": []
+                          },
+                          {
+                            "title": "Device",
+                            "href": "/181507856946077696",
+                            "children": []
+                          },
+                          {
+                            "title": "Superapp Theme",
+                            "href": "/181507877052960768",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Capsule Button Event Listener",
+                        "href": "/181507908627066880",
+                        "children": [
+                          {
+                            "title": "Close Button",
+                            "href": "/181507937881288704",
+                            "children": []
+                          },
+                          {
+                            "title": "More Button",
+                            "href": "/181507958317625344",
+                            "children": []
+                          },
+                          {
+                            "title": "Extension Button List for the More Menu",
+                            "href": "/181507980211408896",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Image Loading API",
+                        "href": "/181507927003975680",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Image Selection",
+                        "href": "/181508033361580032",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Image Preview",
+                        "href": "/181508065110257664",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize document preview",
+                        "href": "/181508093491544064",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize the QR Code Scanning API",
+                        "href": "/181508151896698880",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize Virtual Domain",
+                        "href": "/181508177148096512",
+                        "children": []
+                      },
+                      {
+                        "title": "Customize UserAgent",
+                        "href": "/181508197443260416",
+                        "children": []
+                      },
+                      {
+                        "title": "Listen to Mini Program Lifecycle",
+                        "href": "/181508334087933952",
+                        "children": []
+                      },
+                      {
+                        "title": "Listen to the Base Library Updates",
+                        "href": "/181508298741485568",
+                        "children": []
+                      },
+                      {
+                        "title": "Special URL Handling in the web-view Component",
+                        "href": "/181508375537602560",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the Current Language",
+                        "href": "/181508396379013120",
+                        "children": []
+                      },
+                      {
+                        "title": "Screenshot, Screen Recording Events, and Adding Watermarks",
+                        "href": "/181508425558786048",
+                        "children": []
+                      },
+                      {
+                        "title": "HTTP Resource Compatibility for iOS 18 and Above",
+                        "href": "/181508447877230592",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Customize Sharing Capabilities",
+                    "href": "/181508486240927744",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize User Attributes",
+                    "href": "/181508510670737408",
+                    "children": [
+                      {
+                        "title": "Set the User ID",
+                        "href": "/181508526968754176",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the User Profile Photo",
+                        "href": "/181508579160068096",
+                        "children": []
+                      },
+                      {
+                        "title": "Set the User Nickname",
+                        "href": "/181508596472127488",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Log and Event Reporting",
+                    "href": "/181508660490227712",
+                    "children": [
+                      {
+                        "title": "SDK Runtime Log Output",
+                        "href": "/181508686352330752",
+                        "children": []
+                      },
+                      {
+                        "title": "Event Reporting",
+                        "href": "/181508705655541760",
+                        "children": []
+                      },
+                      {
+                        "title": "Real-Time Log Reporting",
+                        "href": "/181508725954838528",
+                        "children": []
+                      },
+                      {
+                        "title": "Internal Log Reporting",
+                        "href": "/181508747432325120",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Open APIs",
+                    "href": "/181508814342975488",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize Permission List",
+                    "href": "/148918712811880448",
+                    "children": []
+                  },
+                  {
+                    "title": "Create Shortcut",
+                    "href": "/162573708585254912",
+                    "children": []
+                  },
+                  {
+                    "title": "Customize Player",
+                    "href": "/178892682421768192",
+                    "children": []
+                  },
+                  {
+                    "title": "Others",
+                    "href": "/148918820135940096",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "API Introduction",
+                "href": "/148915053278507008",
+                "children": []
+              },
+              {
+                "title": "Extension SDK",
+                "href": "/148911040586936320",
+                "children": []
+              },
+              {
+                "title": "Preloading Offline Mini Programs",
+                "href": "/148915049482588160",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "iOS FAQs",
+            "href": "/148908721710198784",
+            "children": []
+          },
+          {
+            "title": "iOS Error Codes",
+            "href": "/148908531022528512",
+            "children": []
+          },
+          {
+            "title": "iOS Privacy Compliance",
+            "href": "/173094419834867712",
+            "children": []
+          },
+          {
+            "title": "Practical Tutorial",
+            "href": "/182047725925867520",
+            "children": [
+              {
+                "title": "Practical Tutorial for Superapps",
+                "href": "/182047739125628928",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Flutter",
+        "href": "/145468800156123136",
+        "children": [
+          {
+            "title": "Flutter SDK Description",
+            "href": "/151696137730789376",
+            "children": [
+              {
+                "title": "SDK Overview",
+                "href": "/151696178254913536",
+                "children": []
+              },
+              {
+                "title": "SDK Quick Integration",
+                "href": "/151696400053415936",
+                "children": []
+              },
+              {
+                "title": "Common SDK Integration Issues",
+                "href": "/151697671575621632",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Flutter API",
+            "href": "/151701499574276096",
+            "children": [
+              {
+                "title": "Mini Program Management API",
+                "href": "/151701516791111680",
+                "children": [
+                  {
+                    "title": "Opening the Mini Program",
+                    "href": "/151701526350430208",
+                    "children": []
+                  },
+                  {
+                    "title": "Closing the Mini Program",
+                    "href": "/151701646634680320",
+                    "children": []
+                  },
+                  {
+                    "title": "Deleting the Mini Program",
+                    "href": "/151701748342906880",
+                    "children": []
+                  },
+                  {
+                    "title": "Searching for the Mini Program",
+                    "href": "/151701835459383296",
+                    "children": []
+                  },
+                  {
+                    "title": "Get a List of Recent Visits to the Mini Program",
+                    "href": "/151701885360832512",
+                    "children": []
+                  },
+                  {
+                    "title": "Pre-Downloading a Mini Program",
+                    "href": "/151701887356481536",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Mini Program Capabilities Customization",
+                "href": "/151702031816331264",
+                "children": [
+                  {
+                    "title": "Customizing Mini Program APIs",
+                    "href": "/151702047232655360",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Plugin Customization",
+                "href": "/151702154590609408",
+                "children": [
+                  {
+                    "title": "Customizing Plugin Capabilities",
+                    "href": "/151702170564763648",
+                    "children": []
+                  },
+                  {
+                    "title": "Customizing Mini Program Information API",
+                    "href": "/151702519135776768",
+                    "children": []
+                  },
+                  {
+                    "title": "Customizing the Sharing Capability",
+                    "href": "/151702577455476736",
+                    "children": []
+                  },
+                  {
+                    "title": "Customizing User Attributes",
+                    "href": "/151702922462146560",
+                    "children": []
+                  },
+                  {
+                    "title": "Event Reporting",
+                    "href": "/151702967523979264",
+                    "children": []
+                  },
+                  {
+                    "title": "Open APIs",
+                    "href": "/151703010650300416",
+                    "children": []
+                  },
+                  {
+                    "title": "Others",
+                    "href": "/151703133684150272",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "API Description",
+                "href": "/151703212544405504",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Extensions",
+            "href": "/151696269491744768",
+            "children": []
+          },
+          {
+            "title": "Flutter Privacy Compliance",
+            "href": "/151713300951085056",
+            "children": []
+          },
+          {
+            "title": "Flutter Plugin",
+            "href": "/145469415657009152",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "App Server",
+        "href": "/166118916953890816",
+        "children": [
+          {
+            "title": "Header Information",
+            "href": "/166125400344588288",
+            "children": []
+          },
+          {
+            "title": "Payment Development Notes",
+            "href": "/173831379805331456",
+            "children": [
+              {
+                "title": "Mini Game Payment: Parameter Application and Configuration",
+                "href": "/175274232498049024",
+                "children": [
+                  {
+                    "title": "Parameter Application",
+                    "href": "/175274252765040640",
+                    "children": []
+                  },
+                  {
+                    "title": "Development Required Parameters",
+                    "href": "/175274281186140160",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Mini Game Payment Signature and Verification",
+                "href": "/175270557061169152",
+                "children": []
+              },
+              {
+                "title": "Mini Program Payment: Parameter Application and Configuration",
+                "href": "/173831393093935104",
+                "children": [
+                  {
+                    "title": "Required Development Parameters",
+                    "href": "/173831410260164608",
+                    "children": []
+                  },
+                  {
+                    "title": "Configure API Key",
+                    "href": "/173831422096642048",
+                    "children": []
+                  },
+                  {
+                    "title": "Parameter Application",
+                    "href": "/173831440230715392",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "title": "Mini Program Payment: Signature and Verification",
+                "href": "/173831536590503936",
+                "children": [
+                  {
+                    "title": "Superapp Payment Certificate Signature",
+                    "href": "/173831560385007616",
+                    "children": []
+                  },
+                  {
+                    "title": "Decrypt Callback Messages",
+                    "href": "/173831558002331648",
+                    "children": []
+                  },
+                  {
+                    "title": "Initiate Payment Signature",
+                    "href": "/173831555834122240",
+                    "children": []
+                  },
+                  {
+                    "title": "APIv3 Certificate Signature",
+                    "href": "/173831592315195392",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "API List",
+            "href": "/175269846199795712",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "GUID Generation Rules",
+        "href": "/183500690604494848",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "Guildlines for Mini Program Development",
+    "href": "/147103102021287936",
+    "children": [
+      {
+        "title": "Mini Program Introduction and Development Environment",
+        "href": "/140300112461799424",
+        "children": []
+      },
+      {
+        "title": "Mini Program Code Composition",
+        "href": "/140650633358700544",
+        "children": [
+          {
+            "title": "JSON Configuration",
+            "href": "/140650708099002368",
+            "children": []
+          },
+          {
+            "title": "WXML Template",
+            "href": "/140650712210567168",
+            "children": []
+          },
+          {
+            "title": "WXSS Style",
+            "href": "/140650711081668608",
+            "children": []
+          },
+          {
+            "title": "JavaScript",
+            "href": "/140650710411628544",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "Guidance",
+        "href": "/147103128457867264",
+        "children": [
+          {
+            "title": "Learn About Mini Programs",
+            "href": "/147103704678871040",
+            "children": [
+              {
+                "title": "Mini Program Host Environment",
+                "href": "/147103765390311424",
+                "children": []
+              },
+              {
+                "title": "Operation Mechanism",
+                "href": "/147103766979952640",
+                "children": []
+              },
+              {
+                "title": "Code Structure",
+                "href": "/147103768150224896",
+                "children": []
+              },
+              {
+                "title": "JavaScript Support Overview",
+                "href": "/181895483376881664",
+                "children": []
+              },
+              {
+                "title": "Directory Structure",
+                "href": "/147103769237094400",
+                "children": []
+              },
+              {
+                "title": "Mini Program Update Mechanism",
+                "href": "/181895338363482112",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Configuring Mini Program",
+            "href": "/147103706021265408",
+            "children": [
+              {
+                "title": "Global and Page Configuration",
+                "href": "/147103801850228736",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Mini Program Framework",
+            "href": "/147103708167483392",
+            "children": [
+              {
+                "title": "Introduce",
+                "href": "/147107963718807552",
+                "children": []
+              },
+              {
+                "title": "Logic Layer",
+                "href": "/147107979335249920",
+                "children": []
+              },
+              {
+                "title": "View Layer",
+                "href": "/147107977832640512",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Custom Components",
+            "href": "/147103709745086464",
+            "children": []
+          },
+          {
+            "title": "Basic Competencies",
+            "href": "/147103711808462848",
+            "children": [
+              {
+                "title": "Network",
+                "href": "/147376310961082368",
+                "children": []
+              },
+              {
+                "title": "Storage",
+                "href": "/147107999128764416",
+                "children": []
+              },
+              {
+                "title": "File System",
+                "href": "/147108001073496064",
+                "children": []
+              },
+              {
+                "title": "Subpackage Loading",
+                "href": "/147108002536587264",
+                "children": []
+              },
+              {
+                "title": "Canvas",
+                "href": "/147108005312217088",
+                "children": []
+              },
+              {
+                "title": "Custom TabBar",
+                "href": "/147108006832603136",
+                "children": []
+              },
+              {
+                "title": "Multi-Threaded Worker",
+                "href": "/147108044887846912",
+                "children": []
+              },
+              {
+                "title": "DarkMode Adaptation Guide",
+                "href": "/147108046122418176",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Open Capabilities",
+            "href": "/174367559202328576",
+            "children": [
+              {
+                "title": "Banner Ad",
+                "href": "/174282765504303104",
+                "children": []
+              },
+              {
+                "title": "Rewarded Video Ad",
+                "href": "/174282791305564160",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Framework",
+        "href": "/147103130669314048",
+        "children": [
+          {
+            "title": "Mini Program Configuration",
+            "href": "/147103804318253056",
+            "children": [
+              {
+                "title": "Project Configuration",
+                "href": "/147107686416396288",
+                "children": []
+              },
+              {
+                "title": "Global Configuration",
+                "href": "/147107695675322368",
+                "children": []
+              },
+              {
+                "title": "Page Configuration",
+                "href": "/147107699653636096",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Framework Interface",
+            "href": "/147103997844795392",
+            "children": [
+              {
+                "title": "App",
+                "href": "/147107725409263616",
+                "children": []
+              },
+              {
+                "title": "Page",
+                "href": "/147107727285829632",
+                "children": []
+              },
+              {
+                "title": "Custom Components",
+                "href": "/147107728855826432",
+                "children": []
+              },
+              {
+                "title": "Modularity",
+                "href": "/147107730653855744",
+                "children": []
+              },
+              {
+                "title": "Basic Function",
+                "href": "/147107732457287680",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "WXML Syntax Reference",
+            "href": "/147104265453715456",
+            "children": [
+              {
+                "title": "Introduce",
+                "href": "/147107760508469248",
+                "children": []
+              },
+              {
+                "title": "Data Binding",
+                "href": "/147107762529579008",
+                "children": []
+              },
+              {
+                "title": "List Rendering",
+                "href": "/147107768642777088",
+                "children": []
+              },
+              {
+                "title": "Conditional Rendering",
+                "href": "/147107770715357184",
+                "children": []
+              },
+              {
+                "title": "Templates",
+                "href": "/147107772243587072",
+                "children": []
+              },
+              {
+                "title": "Referencing",
+                "href": "/147107773784797184",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "WXS Syntax Reference",
+            "href": "/147104264072740864",
+            "children": [
+              {
+                "title": "Introduce",
+                "href": "/147107813627011072",
+                "children": []
+              },
+              {
+                "title": "WXS Modules",
+                "href": "/147107815726804992",
+                "children": []
+              },
+              {
+                "title": "Variables",
+                "href": "/147107817194930176",
+                "children": []
+              },
+              {
+                "title": "Annotations",
+                "href": "/147107818582061056",
+                "children": []
+              },
+              {
+                "title": "Operators",
+                "href": "/147107820093059072",
+                "children": []
+              },
+              {
+                "title": "Statements",
+                "href": "/147107847773564928",
+                "children": []
+              },
+              {
+                "title": "Data Types",
+                "href": "/147107850084446208",
+                "children": []
+              },
+              {
+                "title": "Base Library",
+                "href": "/147107852107329536",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Availability",
+            "href": "/131249431933407232",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "Components",
+        "href": "/131249429748174848",
+        "children": [
+          {
+            "title": "Component Overview",
+            "href": "/131249430010318848",
+            "children": []
+          },
+          {
+            "title": "Native Components",
+            "href": "/131249429996687360",
+            "children": []
+          },
+          {
+            "title": "View Container",
+            "href": "/131249429968375808",
+            "children": []
+          },
+          {
+            "title": "Fundamentals",
+            "href": "/131249429946355712",
+            "children": []
+          },
+          {
+            "title": "Map Component",
+            "href": "/131249429897072640",
+            "children": []
+          },
+          {
+            "title": "Media Component",
+            "href": "/131249429853032448",
+            "children": []
+          },
+          {
+            "title": "Open Capabilities",
+            "href": "/131249429838352384",
+            "children": []
+          },
+          {
+            "title": "Canvas",
+            "href": "/131249429823672320",
+            "children": []
+          },
+          {
+            "title": "Navigation Component",
+            "href": "/131249429807943680",
+            "children": []
+          },
+          {
+            "title": "Form Component",
+            "href": "/131249429760757760",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "API",
+        "href": "/131249430026047488",
+        "children": [
+          {
+            "title": "API Overview",
+            "href": "/174465392269332480",
+            "children": []
+          },
+          {
+            "title": "Basic",
+            "href": "/131249431464693760",
+            "children": []
+          },
+          {
+            "title": "Routing",
+            "href": "/131249430070087680",
+            "children": []
+          },
+          {
+            "title": "Navigation",
+            "href": "/131249430054359040",
+            "children": []
+          },
+          {
+            "title": "Share",
+            "href": "/131249430039678976",
+            "children": []
+          },
+          {
+            "title": "Interface",
+            "href": "/131249430085816320",
+            "children": [
+              {
+                "title": "Window",
+                "href": "/131249430268268544",
+                "children": []
+              },
+              {
+                "title": "Font",
+                "href": "/131249430253588480",
+                "children": []
+              },
+              {
+                "title": "Interaction",
+                "href": "/131249430230519808",
+                "children": []
+              },
+              {
+                "title": "Navigation Bar",
+                "href": "/131249430213742592",
+                "children": []
+              },
+              {
+                "title": "Background",
+                "href": "/131249430199062528",
+                "children": []
+              },
+              {
+                "title": "TabBar",
+                "href": "/131249430177042432",
+                "children": []
+              },
+              {
+                "title": "Pull-Down Refresh",
+                "href": "/131249430163410944",
+                "children": []
+              },
+              {
+                "title": "Scroll",
+                "href": "/131249430147682304",
+                "children": []
+              },
+              {
+                "title": "Animation",
+                "href": "/131249430126710784",
+                "children": []
+              },
+              {
+                "title": "Custom Component",
+                "href": "/131249430113079296",
+                "children": []
+              },
+              {
+                "title": "Menu",
+                "href": "/131249430098399232",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Network",
+            "href": "/131249430281900032",
+            "children": [
+              {
+                "title": "UDP Communication",
+                "href": "/131249430409826304",
+                "children": []
+              },
+              {
+                "title": "mDNS",
+                "href": "/131249430394097664",
+                "children": []
+              },
+              {
+                "title": "Make Request",
+                "href": "/131249430377320448",
+                "children": []
+              },
+              {
+                "title": "Upload",
+                "href": "/131249430355300352",
+                "children": []
+              },
+              {
+                "title": "Websocket",
+                "href": "/131249430328037376",
+                "children": []
+              },
+              {
+                "title": "Download",
+                "href": "/131249430311260160",
+                "children": []
+              },
+              {
+                "title": "TCP Communication",
+                "href": "/131249430294482944",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Payment",
+            "href": "/179444158781960192",
+            "children": []
+          },
+          {
+            "title": "Data Cache",
+            "href": "/131249431444770816",
+            "children": []
+          },
+          {
+            "title": "Data Analysis",
+            "href": "/131249431749906432",
+            "children": []
+          },
+          {
+            "title": "Canvas",
+            "href": "/131249431508733952",
+            "children": [
+              {
+                "title": "Canvas Overview",
+                "href": "/131249431570599936",
+                "children": []
+              },
+              {
+                "title": "OffscreenCanvas",
+                "href": "/131249431620931584",
+                "children": []
+              },
+              {
+                "title": "Path2D",
+                "href": "/131249431604154368",
+                "children": []
+              },
+              {
+                "title": "Canvas",
+                "href": "/131249431590522880",
+                "children": []
+              },
+              {
+                "title": "CanvasContext",
+                "href": "/131249431540191232",
+                "children": []
+              },
+              {
+                "title": "Color",
+                "href": "/131249431521316864",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Worker",
+            "href": "/147391331470868480",
+            "children": []
+          },
+          {
+            "title": "Media",
+            "href": "/131249430425554944",
+            "children": [
+              {
+                "title": "Rich Text",
+                "href": "/131249430676164608",
+                "children": []
+              },
+              {
+                "title": "Video",
+                "href": "/131249430636318720",
+                "children": []
+              },
+              {
+                "title": "Recording",
+                "href": "/131249430618492928",
+                "children": []
+              },
+              {
+                "title": "Background Audio",
+                "href": "/131249430596472832",
+                "children": []
+              },
+              {
+                "title": "Map",
+                "href": "/131249430549286912",
+                "children": []
+              },
+              {
+                "title": "Real-Time Audio/Video",
+                "href": "/131249430517829632",
+                "children": []
+              },
+              {
+                "title": "Transparent Video",
+                "href": "/131249430503149568",
+                "children": []
+              },
+              {
+                "title": "Camera",
+                "href": "/131249430485323776",
+                "children": []
+              },
+              {
+                "title": "Image",
+                "href": "/131249430462255104",
+                "children": []
+              },
+              {
+                "title": "Audio",
+                "href": "/131249430439186432",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "WXML",
+            "href": "/131249431726837760",
+            "children": []
+          },
+          {
+            "title": "File",
+            "href": "/131249431634563072",
+            "children": []
+          },
+          {
+            "title": "Device",
+            "href": "/131249430742224896",
+            "children": [
+              {
+                "title": "Contact",
+                "href": "/131249431427993600",
+                "children": []
+              },
+              {
+                "title": "Vibration",
+                "href": "/131249431414362112",
+                "children": []
+              },
+              {
+                "title": "Battery",
+                "href": "/131249431400730624",
+                "children": []
+              },
+              {
+                "title": "Screen",
+                "href": "/131249431383953408",
+                "children": []
+              },
+              {
+                "title": "Memory",
+                "href": "/131249431368224768",
+                "children": []
+              },
+              {
+                "title": "Device Motion",
+                "href": "/131249431353544704",
+                "children": []
+              },
+              {
+                "title": "Accessibility",
+                "href": "/131249431339913216",
+                "children": []
+              },
+              {
+                "title": "Network",
+                "href": "/131249431325233152",
+                "children": []
+              },
+              {
+                "title": "Keyboard",
+                "href": "/131249431309504512",
+                "children": []
+              },
+              {
+                "title": "Phone Call",
+                "href": "/131249431268610048",
+                "children": []
+              },
+              {
+                "title": "Accelerometer",
+                "href": "/131249431253929984",
+                "children": []
+              },
+              {
+                "title": "Compass",
+                "href": "/131249431239249920",
+                "children": []
+              },
+              {
+                "title": "Gyroscope",
+                "href": "/131249431214084096",
+                "children": []
+              },
+              {
+                "title": "SMS",
+                "href": "/131249431201501184",
+                "children": []
+              },
+              {
+                "title": "Code Scanning",
+                "href": "/131249431186821120",
+                "children": []
+              },
+              {
+                "title": "Encryption",
+                "href": "/131249431167946752",
+                "children": []
+              },
+              {
+                "title": "NFC－Ndef",
+                "href": "/131249431145926656",
+                "children": []
+              },
+              {
+                "title": "NFC－NfcA",
+                "href": "/131249431117615104",
+                "children": []
+              },
+              {
+                "title": "NFC－NfcB",
+                "href": "/131249431093497856",
+                "children": []
+              },
+              {
+                "title": "NFC－NfcF",
+                "href": "/131249431068332032",
+                "children": []
+              },
+              {
+                "title": "NFC－NfcV",
+                "href": "/131249431041069056",
+                "children": []
+              },
+              {
+                "title": "WiFi",
+                "href": "/131249431022194688",
+                "children": []
+              },
+              {
+                "title": "Calendar",
+                "href": "/131249431006466048",
+                "children": []
+              },
+              {
+                "title": "Clipboard",
+                "href": "/131249430991785984",
+                "children": []
+              },
+              {
+                "title": "NFC－getNFCAdapter",
+                "href": "/131249430978154496",
+                "children": []
+              },
+              {
+                "title": "NFC－NFCAdapter",
+                "href": "/131249430959280128",
+                "children": []
+              },
+              {
+                "title": "NFC－IsoDep",
+                "href": "/131249430933065728",
+                "children": []
+              },
+              {
+                "title": "NFC－MifareClassic",
+                "href": "/131249430901608448",
+                "children": []
+              },
+              {
+                "title": "NFC－MifareUltralight",
+                "href": "/131249430876442624",
+                "children": []
+              },
+              {
+                "title": "Bluetooth - Low Energy Central Device",
+                "href": "/131249430840791040",
+                "children": []
+              },
+              {
+                "title": "Bluetooth - Low Energy Peripheral Device",
+                "href": "/131249430815625216",
+                "children": []
+              },
+              {
+                "title": "Bluetooth - Beacon",
+                "href": "/131249430797799424",
+                "children": []
+              },
+              {
+                "title": "Bluetooth - General",
+                "href": "/131249430754807808",
+                "children": []
+              },
+              {
+                "title": "Biometric Authentication",
+                "href": "/187215444015812608",
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "Location",
+            "href": "/131249430718107648",
+            "children": []
+          },
+          {
+            "title": "Open APIs",
+            "href": "/131249430691893248",
+            "children": []
+          },
+          {
+            "title": "Custom APIs",
+            "href": "/131249431782412288",
+            "children": []
+          },
+          {
+            "title": "Sensitive APIs",
+            "href": "/131249431762489344",
+            "children": []
+          },
+          {
+            "title": "H5 Real-Time Communication",
+            "href": "/156084488605347840",
+            "children": []
+          },
+          {
+            "title": "Ad",
+            "href": "/174282795294441472",
+            "children": []
+          },
+          {
+            "title": "Authorization Settings",
+            "href": "/187214270411747328",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "Server Backend",
+        "href": "/166118954885279744",
+        "children": [
+          {
+            "title": "Mini Program Login",
+            "href": "/166119061846323200",
+            "children": []
+          },
+          {
+            "title": "Subscription Message",
+            "href": "/166119083146416128",
+            "children": []
+          },
+          {
+            "title": "Mini Program Payment",
+            "href": "/171472710936965120",
+            "children": []
+          },
+          {
+            "title": "Error Code",
+            "href": "/166119313643470848",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "JS SDK",
+        "href": "/147103375157374976",
+        "children": [
+          {
+            "title": "web-view",
+            "href": "/147108256759316480",
+            "children": []
+          },
+          {
+            "title": "API Description",
+            "href": "/147108258790129664",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "Base Library",
+        "href": "/147103378590154752",
+        "children": [
+          {
+            "title": "Base Library Introduction",
+            "href": "/147108262536249344",
+            "children": []
+          },
+          {
+            "title": "Base Library Maintenance",
+            "href": "/147108267438665728",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": "IDE Operation Instructions",
+        "href": "/156070469815316480",
+        "children": []
+      }
+    ]
+  },
+  {
+    "title": "TCMPP OpenAPI Documentation",
+    "href": "/188232035476922368",
+    "children": []
+  }
+]

@@ -1,0 +1,4057 @@
+{
+  "stats": {
+    "complete": 353,
+    "partial": 40,
+    "empty": 5,
+    "missing": 0,
+    "total": 398
+  },
+  "tree": [
+    {
+      "id": "131249433389879296",
+      "title": "Release Notes and Announcements",
+      "href": "/131249433389879296",
+      "path": "Release Notes and Announcements",
+      "depth": 0,
+      "status": "empty",
+      "size": 3499,
+      "children": [
+        {
+          "id": "170207084905058304",
+          "title": "Announcement: Tencent Cloud Mini Program Platform Renamed to Tencent Cloud Super App as a Service on January 2, 2025",
+          "href": "/170207084905058304",
+          "path": "Release Notes and Announcements/Announcement- Tencent Cloud Mini Program Platform Renamed to Tencent Cloud Super App as a Service on January 2, 2025",
+          "depth": 1,
+          "status": "partial",
+          "size": 8288,
+          "children": []
+        },
+        {
+          "id": "148343443856576512",
+          "title": "Android SDK Updates",
+          "href": "/148343443856576512",
+          "path": "Release Notes and Announcements/Android SDK Updates",
+          "depth": 1,
+          "status": "complete",
+          "size": 292066,
+          "children": []
+        },
+        {
+          "id": "148978317151875072",
+          "title": "iOS SDK Updates",
+          "href": "/148978317151875072",
+          "path": "Release Notes and Announcements/iOS SDK Updates",
+          "depth": 1,
+          "status": "complete",
+          "size": 198117,
+          "children": []
+        },
+        {
+          "id": "151713848071868416",
+          "title": "Flutter SDK Updates",
+          "href": "/151713848071868416",
+          "path": "Release Notes and Announcements/Flutter SDK Updates",
+          "depth": 1,
+          "status": "complete",
+          "size": 90441,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "131249433337450496",
+      "title": "Product Introduction",
+      "href": "/131249433337450496",
+      "path": "Product Introduction",
+      "depth": 0,
+      "status": "empty",
+      "size": 3488,
+      "children": [
+        {
+          "id": "131249433376247808",
+          "title": "Overview",
+          "href": "/131249433376247808",
+          "path": "Product Introduction/Overview",
+          "depth": 1,
+          "status": "partial",
+          "size": 6113,
+          "children": []
+        },
+        {
+          "id": "131249433362616320",
+          "title": "Strengths",
+          "href": "/131249433362616320",
+          "path": "Product Introduction/Strengths",
+          "depth": 1,
+          "status": "partial",
+          "size": 7537,
+          "children": []
+        },
+        {
+          "id": "131249433350033408",
+          "title": "Use Cases",
+          "href": "/131249433350033408",
+          "path": "Product Introduction/Use Cases",
+          "depth": 1,
+          "status": "partial",
+          "size": 6910,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "156070593540198400",
+      "title": "Introduction to Platform Functions",
+      "href": "/156070593540198400",
+      "path": "Introduction to Platform Functions",
+      "depth": 0,
+      "status": "empty",
+      "size": 3502,
+      "children": [
+        {
+          "id": "156070625277022208",
+          "title": "Role and User Permission Management",
+          "href": "/156070625277022208",
+          "path": "Introduction to Platform Functions/Role and User Permission Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 13764,
+          "children": []
+        },
+        {
+          "id": "156070625244516352",
+          "title": "Mini Program Release",
+          "href": "/156070625244516352",
+          "path": "Introduction to Platform Functions/Mini Program Release",
+          "depth": 1,
+          "status": "complete",
+          "size": 45728,
+          "children": []
+        },
+        {
+          "id": "156070625213059072",
+          "title": "Application Management",
+          "href": "/156070625213059072",
+          "path": "Introduction to Platform Functions/Application Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 21713,
+          "children": []
+        },
+        {
+          "id": "156070625182650368",
+          "title": "Platform management（1.7）",
+          "href": "/156070625182650368",
+          "path": "Introduction to Platform Functions/Platform management（1.7）",
+          "depth": 1,
+          "status": "complete",
+          "size": 12304,
+          "children": []
+        },
+        {
+          "id": "156070625151193088",
+          "title": "User Management",
+          "href": "/156070625151193088",
+          "path": "Introduction to Platform Functions/User Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 12854,
+          "children": []
+        },
+        {
+          "id": "156070625119735808",
+          "title": "Team Management",
+          "href": "/156070625119735808",
+          "path": "Introduction to Platform Functions/Team Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 26372,
+          "children": []
+        },
+        {
+          "id": "156070625087229952",
+          "title": "Operations Management",
+          "href": "/156070625087229952",
+          "path": "Introduction to Platform Functions/Operations Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 19463,
+          "children": []
+        },
+        {
+          "id": "164312928487301120",
+          "title": "Mini Program Code Hardening",
+          "href": "/164312928487301120",
+          "path": "Introduction to Platform Functions/Mini Program Code Hardening",
+          "depth": 1,
+          "status": "complete",
+          "size": 19162,
+          "children": []
+        },
+        {
+          "id": "164312928432775168",
+          "title": "Mini Program Content Moderation",
+          "href": "/164312928432775168",
+          "path": "Introduction to Platform Functions/Mini Program Content Moderation",
+          "depth": 1,
+          "status": "complete",
+          "size": 14358,
+          "children": []
+        },
+        {
+          "id": "179445510983241728",
+          "title": "Security Center",
+          "href": "/179445510983241728",
+          "path": "Introduction to Platform Functions/Security Center",
+          "depth": 1,
+          "status": "partial",
+          "size": 6993,
+          "children": [
+            {
+              "id": "179445527912853504",
+              "title": "Multi-Factor Authentication",
+              "href": "/179445527912853504",
+              "path": "Introduction to Platform Functions/Security Center/Multi-Factor Authentication",
+              "depth": 2,
+              "status": "complete",
+              "size": 21583,
+              "children": []
+            },
+            {
+              "id": "179445527662243840",
+              "title": "Password Policy Management",
+              "href": "/179445527662243840",
+              "path": "Introduction to Platform Functions/Security Center/Password Policy Management",
+              "depth": 2,
+              "status": "complete",
+              "size": 18663,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "179445510890967040",
+          "title": "Email Management",
+          "href": "/179445510890967040",
+          "path": "Introduction to Platform Functions/Email Management",
+          "depth": 1,
+          "status": "complete",
+          "size": 18493,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "131249432494395392",
+      "title": "Guidelines for Code Integration",
+      "href": "/131249432494395392",
+      "path": "Guidelines for Code Integration",
+      "depth": 0,
+      "status": "empty",
+      "size": 3499,
+      "children": [
+        {
+          "id": "140298535359713280",
+          "title": "Get Demo and SDK",
+          "href": "/140298535359713280",
+          "path": "Guidelines for Code Integration/Get Demo and SDK",
+          "depth": 1,
+          "status": "complete",
+          "size": 11186,
+          "children": []
+        },
+        {
+          "id": "148343340634607616",
+          "title": "Android",
+          "href": "/148343340634607616",
+          "path": "Guidelines for Code Integration/Android",
+          "depth": 1,
+          "status": "partial",
+          "size": 5563,
+          "children": [
+            {
+              "id": "148345108060983296",
+              "title": "Android SDK Description",
+              "href": "/148345108060983296",
+              "path": "Guidelines for Code Integration/Android/Android SDK Description",
+              "depth": 2,
+              "status": "complete",
+              "size": 15208,
+              "children": [
+                {
+                  "id": "148345141073313792",
+                  "title": "SDK Introduction",
+                  "href": "/148345141073313792",
+                  "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Introduction",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 44558,
+                  "children": []
+                },
+                {
+                  "id": "148345153190645760",
+                  "title": "SDK Integration",
+                  "href": "/148345153190645760",
+                  "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Integration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 80519,
+                  "children": []
+                },
+                {
+                  "id": "148345157331988480",
+                  "title": "SDK Integration FAQs",
+                  "href": "/148345157331988480",
+                  "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Integration FAQs",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 9010,
+                  "children": [
+                    {
+                      "id": "185855777004609536",
+                      "title": "Common Build Issues",
+                      "href": "/185855777004609536",
+                      "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Integration FAQs/Common Build Issues",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 32606,
+                      "children": []
+                    },
+                    {
+                      "id": "185855951059763200",
+                      "title": "Common Runtime Issues",
+                      "href": "/185855951059763200",
+                      "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Integration FAQs/Common Runtime Issues",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 40883,
+                      "children": []
+                    },
+                    {
+                      "id": "185855957112078336",
+                      "title": "Dynamic Feature Integration Guide",
+                      "href": "/185855957112078336",
+                      "path": "Guidelines for Code Integration/Android/Android SDK Description/SDK Integration FAQs/Dynamic Feature Integration Guide",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 41986,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "148343436158447616",
+              "title": "Android API",
+              "href": "/148343436158447616",
+              "path": "Guidelines for Code Integration/Android/Android API",
+              "depth": 2,
+              "status": "partial",
+              "size": 7787,
+              "children": [
+                {
+                  "id": "148343429783490560",
+                  "title": "Mini Program Management APIs",
+                  "href": "/148343429783490560",
+                  "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10740,
+                  "children": [
+                    {
+                      "id": "148349375446536192",
+                      "title": "Opening a Mini Program",
+                      "href": "/148349375446536192",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Opening a Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 119691,
+                      "children": []
+                    },
+                    {
+                      "id": "148349379304247296",
+                      "title": "Closing Mini Programs",
+                      "href": "/148349379304247296",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Closing Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 28217,
+                      "children": []
+                    },
+                    {
+                      "id": "148344692212371456",
+                      "title": "Deleting Mini Programs",
+                      "href": "/148344692212371456",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Deleting Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 36721,
+                      "children": []
+                    },
+                    {
+                      "id": "148349383319416832",
+                      "title": "Searching Mini Programs",
+                      "href": "/148349383319416832",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Searching Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 108775,
+                      "children": []
+                    },
+                    {
+                      "id": "148349385376018432",
+                      "title": "Getting the List of Recently Accessed Mini Programs",
+                      "href": "/148349385376018432",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Getting the List of Recently Accessed Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 23668,
+                      "children": []
+                    },
+                    {
+                      "id": "148349386876186624",
+                      "title": "Pre-Downloading Mini Program Package",
+                      "href": "/148349386876186624",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Pre-Downloading Mini Program Package",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 51752,
+                      "children": []
+                    },
+                    {
+                      "id": "148349388920205312",
+                      "title": "Multi-Process Interaction",
+                      "href": "/148349388920205312",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Multi-Process Interaction",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 109075,
+                      "children": []
+                    },
+                    {
+                      "id": "186426218931695616",
+                      "title": "Return to the Mini Program",
+                      "href": "/186426218931695616",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Return to the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 21630,
+                      "children": []
+                    },
+                    {
+                      "id": "181888075724226560",
+                      "title": "Cache Management",
+                      "href": "/181888075724226560",
+                      "path": "Guidelines for Code Integration/Android/Android API/Mini Program Management APIs/Cache Management",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 44195,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148343434468831232",
+                  "title": "Mini Program File Management",
+                  "href": "/148343434468831232",
+                  "path": "Guidelines for Code Integration/Android/Android API/Mini Program File Management",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 26062,
+                  "children": []
+                },
+                {
+                  "id": "148346497461944320",
+                  "title": "Custom Mini Program Capabilities",
+                  "href": "/148346497461944320",
+                  "path": "Guidelines for Code Integration/Android/Android API/Custom Mini Program Capabilities",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10744,
+                  "children": [
+                    {
+                      "id": "148346538271633408",
+                      "title": "Custom Mini Program APIs",
+                      "href": "/148346538271633408",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom Mini Program Capabilities/Custom Mini Program APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 143312,
+                      "children": []
+                    },
+                    {
+                      "id": "148348443288686592",
+                      "title": "Custom API Example",
+                      "href": "/148348443288686592",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom Mini Program Capabilities/Custom API Example",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 105225,
+                      "children": []
+                    },
+                    {
+                      "id": "148348444736237568",
+                      "title": "Custom Mini Program View Components",
+                      "href": "/148348444736237568",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom Mini Program Capabilities/Custom Mini Program View Components",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 78494,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148346732938559488",
+                  "title": "Custom SDK Capabilities",
+                  "href": "/148346732938559488",
+                  "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10735,
+                  "children": [
+                    {
+                      "id": "181509620771958784",
+                      "title": "Customize UI",
+                      "href": "/181509620771958784",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15195,
+                      "children": [
+                        {
+                          "id": "181509673915404288",
+                          "title": "Mini Program Navigation Bar Icons",
+                          "href": "/181509673915404288",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/Mini Program Navigation Bar Icons",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 88692,
+                          "children": []
+                        },
+                        {
+                          "id": "181509759370174464",
+                          "title": "Mini Program Loading Page",
+                          "href": "/181509759370174464",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/Mini Program Loading Page",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 73211,
+                          "children": []
+                        },
+                        {
+                          "id": "181509783087738880",
+                          "title": "Mini Program Authorization Pop-Up",
+                          "href": "/181509783087738880",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/Mini Program Authorization Pop-Up",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 123121,
+                          "children": []
+                        },
+                        {
+                          "id": "181509815994150912",
+                          "title": "Web-View Component Progress Bar",
+                          "href": "/181509815994150912",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/Web-View Component Progress Bar",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 30048,
+                          "children": []
+                        },
+                        {
+                          "id": "181509876478144512",
+                          "title": "Generic Dialog",
+                          "href": "/181509876478144512",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/Generic Dialog",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 51634,
+                          "children": []
+                        },
+                        {
+                          "id": "185856209306988544",
+                          "title": "ActionSheet",
+                          "href": "/185856209306988544",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize UI/ActionSheet",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 78558,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181509933959479296",
+                      "title": "Mini Program SDK APIs",
+                      "href": "/181509933959479296",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15388,
+                      "children": [
+                        {
+                          "id": "181509958819672064",
+                          "title": "Introduction",
+                          "href": "/181509958819672064",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Introduction",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 27664,
+                          "children": []
+                        },
+                        {
+                          "id": "181509981533999104",
+                          "title": "Superapp Information",
+                          "href": "/181509981533999104",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Superapp Information",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 30181,
+                          "children": []
+                        },
+                        {
+                          "id": "181510154250702848",
+                          "title": "Capsule Button Event Listener",
+                          "href": "/181510154250702848",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 22801,
+                          "children": [
+                            {
+                              "id": "181510189498585088",
+                              "title": "Close Button",
+                              "href": "/181510189498585088",
+                              "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/Close Button",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 38265,
+                              "children": []
+                            },
+                            {
+                              "id": "181510218239004672",
+                              "title": "More Button",
+                              "href": "/181510218239004672",
+                              "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/More Button",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 34119,
+                              "children": []
+                            },
+                            {
+                              "id": "181510247357345792",
+                              "title": "Extension Button List for the More Menu",
+                              "href": "/181510247357345792",
+                              "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/Extension Button List for the More Menu",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 71384,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "181510281878720512",
+                          "title": "Image Loading API",
+                          "href": "/181510281878720512",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Image Loading API",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 44441,
+                          "children": []
+                        },
+                        {
+                          "id": "181510317789179904",
+                          "title": "Customize Image Selection",
+                          "href": "/181510317789179904",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize Image Selection",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 166306,
+                          "children": []
+                        },
+                        {
+                          "id": "181510347285590016",
+                          "title": "Customize Image Preview",
+                          "href": "/181510347285590016",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize Image Preview",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 45098,
+                          "children": []
+                        },
+                        {
+                          "id": "181510395059793920",
+                          "title": "Customize the QR Code Scanning API",
+                          "href": "/181510395059793920",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize the QR Code Scanning API",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 31312,
+                          "children": []
+                        },
+                        {
+                          "id": "181510423229235200",
+                          "title": "Customize Virtual Domain",
+                          "href": "/181510423229235200",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize Virtual Domain",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 39040,
+                          "children": []
+                        },
+                        {
+                          "id": "181510460419190784",
+                          "title": "Customize UserAgent",
+                          "href": "/181510460419190784",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize UserAgent",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 39919,
+                          "children": []
+                        },
+                        {
+                          "id": "181897397519405056",
+                          "title": "Customize Mini Program Cache Size",
+                          "href": "/181897397519405056",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize Mini Program Cache Size",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 42918,
+                          "children": []
+                        },
+                        {
+                          "id": "181510537314390016",
+                          "title": "Listen to Mini Program Lifecycle",
+                          "href": "/181510537314390016",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Listen to Mini Program Lifecycle",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 29190,
+                          "children": []
+                        },
+                        {
+                          "id": "181510569766187008",
+                          "title": "Customize the Base Library Update Strategy",
+                          "href": "/181510569766187008",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize the Base Library Update Strategy",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 28697,
+                          "children": []
+                        },
+                        {
+                          "id": "181510609994252288",
+                          "title": "Customize Storage Path for Saving Files in the Mini Program",
+                          "href": "/181510609994252288",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Customize Storage Path for Saving Files in the Mini Program",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 27935,
+                          "children": []
+                        },
+                        {
+                          "id": "181510642753949696",
+                          "title": "Special URL Handling in the web-view Component",
+                          "href": "/181510642753949696",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Special URL Handling in the web-view Component",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 42709,
+                          "children": []
+                        },
+                        {
+                          "id": "181510676049993728",
+                          "title": "Screenshot, Screen Recording Events, and Adding Watermarks",
+                          "href": "/181510676049993728",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Screenshot, Screen Recording Events, and Adding Watermarks",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 73185,
+                          "children": []
+                        },
+                        {
+                          "id": "181510706376888320",
+                          "title": "Set the Current Language",
+                          "href": "/181510706376888320",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Mini Program SDK APIs/Set the Current Language",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 30262,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "148361875019812864",
+                      "title": "Custom Sharing Capabilities",
+                      "href": "/148361875019812864",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Custom Sharing Capabilities",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 81002,
+                      "children": []
+                    },
+                    {
+                      "id": "181510864116293632",
+                      "title": "Customize User Attributes",
+                      "href": "/181510864116293632",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize User Attributes",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15208,
+                      "children": [
+                        {
+                          "id": "181510902454308864",
+                          "title": "Set the User ID",
+                          "href": "/181510902454308864",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize User Attributes/Set the User ID",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 22440,
+                          "children": []
+                        },
+                        {
+                          "id": "181511004955635712",
+                          "title": "Set the User Profile Photo",
+                          "href": "/181511004955635712",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize User Attributes/Set the User Profile Photo",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 19799,
+                          "children": []
+                        },
+                        {
+                          "id": "181511029627138048",
+                          "title": "Set the User Nickname",
+                          "href": "/181511029627138048",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Customize User Attributes/Set the User Nickname",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 19740,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181511087231070208",
+                      "title": "Log and Event Reporting",
+                      "href": "/181511087231070208",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Log and Event Reporting",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15390,
+                      "children": [
+                        {
+                          "id": "181511139503808512",
+                          "title": "SDK Runtime Log Output",
+                          "href": "/181511139503808512",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Log and Event Reporting/SDK Runtime Log Output",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 63028,
+                          "children": []
+                        },
+                        {
+                          "id": "181511172336234496",
+                          "title": "Event Reporting",
+                          "href": "/181511172336234496",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Log and Event Reporting/Event Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 42044,
+                          "children": []
+                        },
+                        {
+                          "id": "181511203162681344",
+                          "title": "Real-Time Log Reporting",
+                          "href": "/181511203162681344",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Log and Event Reporting/Real-Time Log Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 27555,
+                          "children": []
+                        },
+                        {
+                          "id": "181511282305531904",
+                          "title": "Internal Log Reporting",
+                          "href": "/181511282305531904",
+                          "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Log and Event Reporting/Internal Log Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 23011,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "148361880884670464",
+                      "title": "Custom Authorization List",
+                      "href": "/148361880884670464",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Custom Authorization List",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 50241,
+                      "children": []
+                    },
+                    {
+                      "id": "148361882215657472",
+                      "title": "Custom Permission Requests",
+                      "href": "/148361882215657472",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Custom Permission Requests",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 72903,
+                      "children": []
+                    },
+                    {
+                      "id": "148361884701487104",
+                      "title": "Open APIs",
+                      "href": "/148361884701487104",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Open APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 248968,
+                      "children": []
+                    },
+                    {
+                      "id": "152806064623656960",
+                      "title": "Others",
+                      "href": "/152806064623656960",
+                      "path": "Guidelines for Code Integration/Android/Android API/Custom SDK Capabilities/Others",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 35714,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148346576954490880",
+                  "title": "API Description",
+                  "href": "/148346576954490880",
+                  "path": "Guidelines for Code Integration/Android/Android API/API Description",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 506554,
+                  "children": []
+                },
+                {
+                  "id": "148343432210558976",
+                  "title": "Extension SDK",
+                  "href": "/148343432210558976",
+                  "path": "Guidelines for Code Integration/Android/Android API/Extension SDK",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 263755,
+                  "children": []
+                },
+                {
+                  "id": "148346582878400512",
+                  "title": "Preconfigure Offline Mini Programs",
+                  "href": "/148346582878400512",
+                  "path": "Guidelines for Code Integration/Android/Android API/Preconfigure Offline Mini Programs",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 16743,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "148343438850846720",
+              "title": "Android SDK Description",
+              "href": "/148343438850846720",
+              "path": "Guidelines for Code Integration/Android/Android SDK Description",
+              "depth": 2,
+              "status": "complete",
+              "size": 15208,
+              "children": []
+            },
+            {
+              "id": "148343437345435648",
+              "title": "Android FAQs",
+              "href": "/148343437345435648",
+              "path": "Guidelines for Code Integration/Android/Android FAQs",
+              "depth": 2,
+              "status": "complete",
+              "size": 282890,
+              "children": []
+            },
+            {
+              "id": "148343440127692800",
+              "title": "Android Error Codes",
+              "href": "/148343440127692800",
+              "path": "Guidelines for Code Integration/Android/Android Error Codes",
+              "depth": 2,
+              "status": "complete",
+              "size": 22538,
+              "children": []
+            },
+            {
+              "id": "173094359491416064",
+              "title": "Android Privacy Compliance",
+              "href": "/173094359491416064",
+              "path": "Guidelines for Code Integration/Android/Android Privacy Compliance",
+              "depth": 2,
+              "status": "complete",
+              "size": 35293,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "148908496988827648",
+          "title": "iOS",
+          "href": "/148908496988827648",
+          "path": "Guidelines for Code Integration/iOS",
+          "depth": 1,
+          "status": "partial",
+          "size": 5559,
+          "children": [
+            {
+              "id": "148913440417611776",
+              "title": "iOS SDK Description",
+              "href": "/148913440417611776",
+              "path": "Guidelines for Code Integration/iOS/iOS SDK Description",
+              "depth": 2,
+              "status": "partial",
+              "size": 7840,
+              "children": [
+                {
+                  "id": "148913143686459392",
+                  "title": "SDK Introduction",
+                  "href": "/148913143686459392",
+                  "path": "Guidelines for Code Integration/iOS/iOS SDK Description/SDK Introduction",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 14501,
+                  "children": []
+                },
+                {
+                  "id": "148913516627914752",
+                  "title": "SDK Quick Integration",
+                  "href": "/148913516627914752",
+                  "path": "Guidelines for Code Integration/iOS/iOS SDK Description/SDK Quick Integration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 79948,
+                  "children": []
+                },
+                {
+                  "id": "148913514433654784",
+                  "title": "SDK Integration FAQs",
+                  "href": "/148913514433654784",
+                  "path": "Guidelines for Code Integration/iOS/iOS SDK Description/SDK Integration FAQs",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 22873,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "148913119900233728",
+              "title": "iOS API",
+              "href": "/148913119900233728",
+              "path": "Guidelines for Code Integration/iOS/iOS API",
+              "depth": 2,
+              "status": "partial",
+              "size": 7828,
+              "children": [
+                {
+                  "id": "148916907756580864",
+                  "title": "Mini Program Management APIs",
+                  "href": "/148916907756580864",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10790,
+                  "children": [
+                    {
+                      "id": "148976730680233984",
+                      "title": "Open a Mini Program",
+                      "href": "/148976730680233984",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Open a Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 94272,
+                      "children": []
+                    },
+                    {
+                      "id": "148976735573159936",
+                      "title": "Closing Mini Programs",
+                      "href": "/148976735573159936",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Closing Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 32903,
+                      "children": []
+                    },
+                    {
+                      "id": "148977101886697472",
+                      "title": "Deleting Mini Programs",
+                      "href": "/148977101886697472",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Deleting Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 30666,
+                      "children": []
+                    },
+                    {
+                      "id": "148919781410566144",
+                      "title": "Searching Mini Programs",
+                      "href": "/148919781410566144",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Searching Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 65767,
+                      "children": []
+                    },
+                    {
+                      "id": "148976737346301952",
+                      "title": "Getting Recently Accessed Mini Program List and Information",
+                      "href": "/148976737346301952",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Getting Recently Accessed Mini Program List and Information",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 20086,
+                      "children": []
+                    },
+                    {
+                      "id": "148976738609754112",
+                      "title": "Pre-Downloading Mini Programs",
+                      "href": "/148976738609754112",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Pre-Downloading Mini Programs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 22015,
+                      "children": []
+                    },
+                    {
+                      "id": "182069901006135296",
+                      "title": "Cache Management",
+                      "href": "/182069901006135296",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program Management APIs/Cache Management",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 57658,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148915048142487552",
+                  "title": "Mini Program File Management",
+                  "href": "/148915048142487552",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Mini Program File Management",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 32752,
+                  "children": []
+                },
+                {
+                  "id": "148915727312523264",
+                  "title": "Customize Mini Program Capabilities",
+                  "href": "/148915727312523264",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Customize Mini Program Capabilities",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10797,
+                  "children": [
+                    {
+                      "id": "148915758418718720",
+                      "title": "Custom Mini Program APIs",
+                      "href": "/148915758418718720",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize Mini Program Capabilities/Custom Mini Program APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 86571,
+                      "children": []
+                    },
+                    {
+                      "id": "148915992672497664",
+                      "title": "Customize Mini Program View Components",
+                      "href": "/148915992672497664",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize Mini Program Capabilities/Customize Mini Program View Components",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 95348,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148914808699203584",
+                  "title": "Customize SDK Capabilities",
+                  "href": "/148914808699203584",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 10788,
+                  "children": [
+                    {
+                      "id": "148918098307485696",
+                      "title": "Introduction",
+                      "href": "/148918098307485696",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Introduction",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 26963,
+                      "children": []
+                    },
+                    {
+                      "id": "181505301457313792",
+                      "title": "Customize UI",
+                      "href": "/181505301457313792",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15668,
+                      "children": [
+                        {
+                          "id": "181505613267578880",
+                          "title": "Mini Program Navigation Bar Icons",
+                          "href": "/181505613267578880",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Navigation Bar Icons",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 39928,
+                          "children": []
+                        },
+                        {
+                          "id": "181505790983901184",
+                          "title": "Mini Program Loading Page",
+                          "href": "/181505790983901184",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Loading Page",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 25476,
+                          "children": []
+                        },
+                        {
+                          "id": "181505823109173248",
+                          "title": "Mini Program Authorization Popup",
+                          "href": "/181505823109173248",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Authorization Popup",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 34603,
+                          "children": []
+                        },
+                        {
+                          "id": "181505851789824000",
+                          "title": "Mini Program Internal UI Views",
+                          "href": "/181505851789824000",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Internal UI Views",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 18576,
+                          "children": [
+                            {
+                              "id": "181505885332566016",
+                              "title": "Loading",
+                              "href": "/181505885332566016",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Internal UI Views/Loading",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 26429,
+                              "children": []
+                            },
+                            {
+                              "id": "181505957434855424",
+                              "title": "Toast",
+                              "href": "/181505957434855424",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Internal UI Views/Toast",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 26517,
+                              "children": []
+                            },
+                            {
+                              "id": "181505986219208704",
+                              "title": "ActionSheet",
+                              "href": "/181505986219208704",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Internal UI Views/ActionSheet",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 46502,
+                              "children": []
+                            },
+                            {
+                              "id": "181506006629330944",
+                              "title": "Modal",
+                              "href": "/181506006629330944",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Mini Program Internal UI Views/Modal",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 29060,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "181506027440984064",
+                          "title": "Web-View Component Progress Bar",
+                          "href": "/181506027440984064",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Web-View Component Progress Bar",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 30608,
+                          "children": []
+                        },
+                        {
+                          "id": "181506064755453952",
+                          "title": "Set Mini Program Transition Animation",
+                          "href": "/181506064755453952",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize UI/Set Mini Program Transition Animation",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 22420,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181507710418972672",
+                      "title": "Mini Program SDK APIs",
+                      "href": "/181507710418972672",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15861,
+                      "children": [
+                        {
+                          "id": "181507761925099520",
+                          "title": "Superapp Information",
+                          "href": "/181507761925099520",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Superapp Information",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 23042,
+                          "children": [
+                            {
+                              "id": "181507808858820608",
+                              "title": "Superapp Name",
+                              "href": "/181507808858820608",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Superapp Information/Superapp Name",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 26655,
+                              "children": []
+                            },
+                            {
+                              "id": "181507835606331392",
+                              "title": "Superapp Version",
+                              "href": "/181507835606331392",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Superapp Information/Superapp Version",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 26698,
+                              "children": []
+                            },
+                            {
+                              "id": "181507856946077696",
+                              "title": "Device",
+                              "href": "/181507856946077696",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Superapp Information/Device",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 26487,
+                              "children": []
+                            },
+                            {
+                              "id": "181507877052960768",
+                              "title": "Superapp Theme",
+                              "href": "/181507877052960768",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Superapp Information/Superapp Theme",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 27937,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "181507908627066880",
+                          "title": "Capsule Button Event Listener",
+                          "href": "/181507908627066880",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 23268,
+                          "children": [
+                            {
+                              "id": "181507937881288704",
+                              "title": "Close Button",
+                              "href": "/181507937881288704",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/Close Button",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 28857,
+                              "children": []
+                            },
+                            {
+                              "id": "181507958317625344",
+                              "title": "More Button",
+                              "href": "/181507958317625344",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/More Button",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 37175,
+                              "children": []
+                            },
+                            {
+                              "id": "181507980211408896",
+                              "title": "Extension Button List for the More Menu",
+                              "href": "/181507980211408896",
+                              "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Capsule Button Event Listener/Extension Button List for the More Menu",
+                              "depth": 6,
+                              "status": "complete",
+                              "size": 63694,
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "181507927003975680",
+                          "title": "Image Loading API",
+                          "href": "/181507927003975680",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Image Loading API",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 26361,
+                          "children": []
+                        },
+                        {
+                          "id": "181508033361580032",
+                          "title": "Customize Image Selection",
+                          "href": "/181508033361580032",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize Image Selection",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 42617,
+                          "children": []
+                        },
+                        {
+                          "id": "181508065110257664",
+                          "title": "Customize Image Preview",
+                          "href": "/181508065110257664",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize Image Preview",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 30384,
+                          "children": []
+                        },
+                        {
+                          "id": "181508093491544064",
+                          "title": "Customize document preview",
+                          "href": "/181508093491544064",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize document preview",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 28838,
+                          "children": []
+                        },
+                        {
+                          "id": "181508151896698880",
+                          "title": "Customize the QR Code Scanning API",
+                          "href": "/181508151896698880",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize the QR Code Scanning API",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 29048,
+                          "children": []
+                        },
+                        {
+                          "id": "181508177148096512",
+                          "title": "Customize Virtual Domain",
+                          "href": "/181508177148096512",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize Virtual Domain",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 29810,
+                          "children": []
+                        },
+                        {
+                          "id": "181508197443260416",
+                          "title": "Customize UserAgent",
+                          "href": "/181508197443260416",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Customize UserAgent",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 26900,
+                          "children": []
+                        },
+                        {
+                          "id": "181508334087933952",
+                          "title": "Listen to Mini Program Lifecycle",
+                          "href": "/181508334087933952",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Listen to Mini Program Lifecycle",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 27293,
+                          "children": []
+                        },
+                        {
+                          "id": "181508298741485568",
+                          "title": "Listen to the Base Library Updates",
+                          "href": "/181508298741485568",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Listen to the Base Library Updates",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 27742,
+                          "children": []
+                        },
+                        {
+                          "id": "181508375537602560",
+                          "title": "Special URL Handling in the web-view Component",
+                          "href": "/181508375537602560",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Special URL Handling in the web-view Component",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 29619,
+                          "children": []
+                        },
+                        {
+                          "id": "181508396379013120",
+                          "title": "Set the Current Language",
+                          "href": "/181508396379013120",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Set the Current Language",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 24718,
+                          "children": []
+                        },
+                        {
+                          "id": "181508425558786048",
+                          "title": "Screenshot, Screen Recording Events, and Adding Watermarks",
+                          "href": "/181508425558786048",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/Screenshot, Screen Recording Events, and Adding Watermarks",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 26539,
+                          "children": []
+                        },
+                        {
+                          "id": "181508447877230592",
+                          "title": "HTTP Resource Compatibility for iOS 18 and Above",
+                          "href": "/181508447877230592",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Mini Program SDK APIs/HTTP Resource Compatibility for iOS 18 and Above",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 26214,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181508486240927744",
+                      "title": "Customize Sharing Capabilities",
+                      "href": "/181508486240927744",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize Sharing Capabilities",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 80993,
+                      "children": []
+                    },
+                    {
+                      "id": "181508510670737408",
+                      "title": "Customize User Attributes",
+                      "href": "/181508510670737408",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize User Attributes",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 16082,
+                      "children": [
+                        {
+                          "id": "181508526968754176",
+                          "title": "Set the User ID",
+                          "href": "/181508526968754176",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize User Attributes/Set the User ID",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 21966,
+                          "children": []
+                        },
+                        {
+                          "id": "181508579160068096",
+                          "title": "Set the User Profile Photo",
+                          "href": "/181508579160068096",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize User Attributes/Set the User Profile Photo",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 20265,
+                          "children": []
+                        },
+                        {
+                          "id": "181508596472127488",
+                          "title": "Set the User Nickname",
+                          "href": "/181508596472127488",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize User Attributes/Set the User Nickname",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 20258,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181508660490227712",
+                      "title": "Log and Event Reporting",
+                      "href": "/181508660490227712",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Log and Event Reporting",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 16080,
+                      "children": [
+                        {
+                          "id": "181508686352330752",
+                          "title": "SDK Runtime Log Output",
+                          "href": "/181508686352330752",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Log and Event Reporting/SDK Runtime Log Output",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 23142,
+                          "children": []
+                        },
+                        {
+                          "id": "181508705655541760",
+                          "title": "Event Reporting",
+                          "href": "/181508705655541760",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Log and Event Reporting/Event Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 34159,
+                          "children": []
+                        },
+                        {
+                          "id": "181508725954838528",
+                          "title": "Real-Time Log Reporting",
+                          "href": "/181508725954838528",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Log and Event Reporting/Real-Time Log Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 29617,
+                          "children": []
+                        },
+                        {
+                          "id": "181508747432325120",
+                          "title": "Internal Log Reporting",
+                          "href": "/181508747432325120",
+                          "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Log and Event Reporting/Internal Log Reporting",
+                          "depth": 5,
+                          "status": "complete",
+                          "size": 23370,
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "181508814342975488",
+                      "title": "Open APIs",
+                      "href": "/181508814342975488",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Open APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 115143,
+                      "children": []
+                    },
+                    {
+                      "id": "148918712811880448",
+                      "title": "Customize Permission List",
+                      "href": "/148918712811880448",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize Permission List",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 46350,
+                      "children": []
+                    },
+                    {
+                      "id": "162573708585254912",
+                      "title": "Create Shortcut",
+                      "href": "/162573708585254912",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Create Shortcut",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 33752,
+                      "children": []
+                    },
+                    {
+                      "id": "178892682421768192",
+                      "title": "Customize Player",
+                      "href": "/178892682421768192",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Customize Player",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 103092,
+                      "children": []
+                    },
+                    {
+                      "id": "148918820135940096",
+                      "title": "Others",
+                      "href": "/148918820135940096",
+                      "path": "Guidelines for Code Integration/iOS/iOS API/Customize SDK Capabilities/Others",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 84083,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "148915053278507008",
+                  "title": "API Introduction",
+                  "href": "/148915053278507008",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/API Introduction",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 47321,
+                  "children": []
+                },
+                {
+                  "id": "148911040586936320",
+                  "title": "Extension SDK",
+                  "href": "/148911040586936320",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Extension SDK",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 150554,
+                  "children": []
+                },
+                {
+                  "id": "148915049482588160",
+                  "title": "Preloading Offline Mini Programs",
+                  "href": "/148915049482588160",
+                  "path": "Guidelines for Code Integration/iOS/iOS API/Preloading Offline Mini Programs",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 21354,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "148908721710198784",
+              "title": "iOS FAQs",
+              "href": "/148908721710198784",
+              "path": "Guidelines for Code Integration/iOS/iOS FAQs",
+              "depth": 2,
+              "status": "complete",
+              "size": 54833,
+              "children": []
+            },
+            {
+              "id": "148908531022528512",
+              "title": "iOS Error Codes",
+              "href": "/148908531022528512",
+              "path": "Guidelines for Code Integration/iOS/iOS Error Codes",
+              "depth": 2,
+              "status": "complete",
+              "size": 31374,
+              "children": []
+            },
+            {
+              "id": "173094419834867712",
+              "title": "iOS Privacy Compliance",
+              "href": "/173094419834867712",
+              "path": "Guidelines for Code Integration/iOS/iOS Privacy Compliance",
+              "depth": 2,
+              "status": "complete",
+              "size": 24237,
+              "children": []
+            },
+            {
+              "id": "182047725925867520",
+              "title": "Practical Tutorial",
+              "href": "/182047725925867520",
+              "path": "Guidelines for Code Integration/iOS/Practical Tutorial",
+              "depth": 2,
+              "status": "partial",
+              "size": 8240,
+              "children": [
+                {
+                  "id": "182047739125628928",
+                  "title": "Practical Tutorial for Superapps",
+                  "href": "/182047739125628928",
+                  "path": "Guidelines for Code Integration/iOS/Practical Tutorial/Practical Tutorial for Superapps",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 443990,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "145468800156123136",
+          "title": "Flutter",
+          "href": "/145468800156123136",
+          "path": "Guidelines for Code Integration/Flutter",
+          "depth": 1,
+          "status": "partial",
+          "size": 5563,
+          "children": [
+            {
+              "id": "151696137730789376",
+              "title": "Flutter SDK Description",
+              "href": "/151696137730789376",
+              "path": "Guidelines for Code Integration/Flutter/Flutter SDK Description",
+              "depth": 2,
+              "status": "partial",
+              "size": 7441,
+              "children": [
+                {
+                  "id": "151696178254913536",
+                  "title": "SDK Overview",
+                  "href": "/151696178254913536",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter SDK Description/SDK Overview",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 13778,
+                  "children": []
+                },
+                {
+                  "id": "151696400053415936",
+                  "title": "SDK Quick Integration",
+                  "href": "/151696400053415936",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter SDK Description/SDK Quick Integration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 61765,
+                  "children": []
+                },
+                {
+                  "id": "151697671575621632",
+                  "title": "Common SDK Integration Issues",
+                  "href": "/151697671575621632",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter SDK Description/Common SDK Integration Issues",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 47195,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "151701499574276096",
+              "title": "Flutter API",
+              "href": "/151701499574276096",
+              "path": "Guidelines for Code Integration/Flutter/Flutter API",
+              "depth": 2,
+              "status": "partial",
+              "size": 7429,
+              "children": [
+                {
+                  "id": "151701516791111680",
+                  "title": "Mini Program Management API",
+                  "href": "/151701516791111680",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 9214,
+                  "children": [
+                    {
+                      "id": "151701526350430208",
+                      "title": "Opening the Mini Program",
+                      "href": "/151701526350430208",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Opening the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 30031,
+                      "children": []
+                    },
+                    {
+                      "id": "151701646634680320",
+                      "title": "Closing the Mini Program",
+                      "href": "/151701646634680320",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Closing the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 20823,
+                      "children": []
+                    },
+                    {
+                      "id": "151701748342906880",
+                      "title": "Deleting the Mini Program",
+                      "href": "/151701748342906880",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Deleting the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 31460,
+                      "children": []
+                    },
+                    {
+                      "id": "151701835459383296",
+                      "title": "Searching for the Mini Program",
+                      "href": "/151701835459383296",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Searching for the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 49416,
+                      "children": []
+                    },
+                    {
+                      "id": "151701885360832512",
+                      "title": "Get a List of Recent Visits to the Mini Program",
+                      "href": "/151701885360832512",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Get a List of Recent Visits to the Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 16333,
+                      "children": []
+                    },
+                    {
+                      "id": "151701887356481536",
+                      "title": "Pre-Downloading a Mini Program",
+                      "href": "/151701887356481536",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Management API/Pre-Downloading a Mini Program",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 21441,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "151702031816331264",
+                  "title": "Mini Program Capabilities Customization",
+                  "href": "/151702031816331264",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Capabilities Customization",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 9226,
+                  "children": [
+                    {
+                      "id": "151702047232655360",
+                      "title": "Customizing Mini Program APIs",
+                      "href": "/151702047232655360",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Mini Program Capabilities Customization/Customizing Mini Program APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 44767,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "151702154590609408",
+                  "title": "Plugin Customization",
+                  "href": "/151702154590609408",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 9207,
+                  "children": [
+                    {
+                      "id": "151702170564763648",
+                      "title": "Customizing Plugin Capabilities",
+                      "href": "/151702170564763648",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Customizing Plugin Capabilities",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 43735,
+                      "children": []
+                    },
+                    {
+                      "id": "151702519135776768",
+                      "title": "Customizing Mini Program Information API",
+                      "href": "/151702519135776768",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Customizing Mini Program Information API",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 17229,
+                      "children": []
+                    },
+                    {
+                      "id": "151702577455476736",
+                      "title": "Customizing the Sharing Capability",
+                      "href": "/151702577455476736",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Customizing the Sharing Capability",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 70648,
+                      "children": []
+                    },
+                    {
+                      "id": "151702922462146560",
+                      "title": "Customizing User Attributes",
+                      "href": "/151702922462146560",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Customizing User Attributes",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 19472,
+                      "children": []
+                    },
+                    {
+                      "id": "151702967523979264",
+                      "title": "Event Reporting",
+                      "href": "/151702967523979264",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Event Reporting",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 19661,
+                      "children": []
+                    },
+                    {
+                      "id": "151703010650300416",
+                      "title": "Open APIs",
+                      "href": "/151703010650300416",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Open APIs",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 61793,
+                      "children": []
+                    },
+                    {
+                      "id": "151703133684150272",
+                      "title": "Others",
+                      "href": "/151703133684150272",
+                      "path": "Guidelines for Code Integration/Flutter/Flutter API/Plugin Customization/Others",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 33115,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "151703212544405504",
+                  "title": "API Description",
+                  "href": "/151703212544405504",
+                  "path": "Guidelines for Code Integration/Flutter/Flutter API/API Description",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 87612,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "151696269491744768",
+              "title": "Extensions",
+              "href": "/151696269491744768",
+              "path": "Guidelines for Code Integration/Flutter/Extensions",
+              "depth": 2,
+              "status": "complete",
+              "size": 20746,
+              "children": []
+            },
+            {
+              "id": "151713300951085056",
+              "title": "Flutter Privacy Compliance",
+              "href": "/151713300951085056",
+              "path": "Guidelines for Code Integration/Flutter/Flutter Privacy Compliance",
+              "depth": 2,
+              "status": "complete",
+              "size": 19934,
+              "children": []
+            },
+            {
+              "id": "145469415657009152",
+              "title": "Flutter Plugin",
+              "href": "/145469415657009152",
+              "path": "Guidelines for Code Integration/Flutter/Flutter Plugin",
+              "depth": 2,
+              "status": "complete",
+              "size": 315697,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "166118916953890816",
+          "title": "App Server",
+          "href": "/166118916953890816",
+          "path": "Guidelines for Code Integration/App Server",
+          "depth": 1,
+          "status": "partial",
+          "size": 5566,
+          "children": [
+            {
+              "id": "166125400344588288",
+              "title": "Header Information",
+              "href": "/166125400344588288",
+              "path": "Guidelines for Code Integration/App Server/Header Information",
+              "depth": 2,
+              "status": "complete",
+              "size": 57992,
+              "children": []
+            },
+            {
+              "id": "173831379805331456",
+              "title": "Payment Development Notes",
+              "href": "/173831379805331456",
+              "path": "Guidelines for Code Integration/App Server/Payment Development Notes",
+              "depth": 2,
+              "status": "partial",
+              "size": 6684,
+              "children": [
+                {
+                  "id": "175274232498049024",
+                  "title": "Mini Game Payment: Parameter Application and Configuration",
+                  "href": "/175274232498049024",
+                  "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Game Payment- Parameter Application and Configuration",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 8597,
+                  "children": [
+                    {
+                      "id": "175274252765040640",
+                      "title": "Parameter Application",
+                      "href": "/175274252765040640",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Game Payment- Parameter Application and Configuration/Parameter Application",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 13485,
+                      "children": []
+                    },
+                    {
+                      "id": "175274281186140160",
+                      "title": "Development Required Parameters",
+                      "href": "/175274281186140160",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Game Payment- Parameter Application and Configuration/Development Required Parameters",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 13879,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "175270557061169152",
+                  "title": "Mini Game Payment Signature and Verification",
+                  "href": "/175270557061169152",
+                  "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Game Payment Signature and Verification",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 25567,
+                  "children": []
+                },
+                {
+                  "id": "173831393093935104",
+                  "title": "Mini Program Payment: Parameter Application and Configuration",
+                  "href": "/173831393093935104",
+                  "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Parameter Application and Configuration",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 8601,
+                  "children": [
+                    {
+                      "id": "173831410260164608",
+                      "title": "Required Development Parameters",
+                      "href": "/173831410260164608",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Parameter Application and Configuration/Required Development Parameters",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 16479,
+                      "children": []
+                    },
+                    {
+                      "id": "173831422096642048",
+                      "title": "Configure API Key",
+                      "href": "/173831422096642048",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Parameter Application and Configuration/Configure API Key",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 10385,
+                      "children": []
+                    },
+                    {
+                      "id": "173831440230715392",
+                      "title": "Parameter Application",
+                      "href": "/173831440230715392",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Parameter Application and Configuration/Parameter Application",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 14335,
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "173831536590503936",
+                  "title": "Mini Program Payment: Signature and Verification",
+                  "href": "/173831536590503936",
+                  "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Signature and Verification",
+                  "depth": 3,
+                  "status": "partial",
+                  "size": 8587,
+                  "children": [
+                    {
+                      "id": "173831560385007616",
+                      "title": "Superapp Payment Certificate Signature",
+                      "href": "/173831560385007616",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Signature and Verification/Superapp Payment Certificate Signature",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 15974,
+                      "children": []
+                    },
+                    {
+                      "id": "173831558002331648",
+                      "title": "Decrypt Callback Messages",
+                      "href": "/173831558002331648",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Signature and Verification/Decrypt Callback Messages",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 32583,
+                      "children": []
+                    },
+                    {
+                      "id": "173831555834122240",
+                      "title": "Initiate Payment Signature",
+                      "href": "/173831555834122240",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Signature and Verification/Initiate Payment Signature",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 28631,
+                      "children": []
+                    },
+                    {
+                      "id": "173831592315195392",
+                      "title": "APIv3 Certificate Signature",
+                      "href": "/173831592315195392",
+                      "path": "Guidelines for Code Integration/App Server/Payment Development Notes/Mini Program Payment- Signature and Verification/APIv3 Certificate Signature",
+                      "depth": 4,
+                      "status": "complete",
+                      "size": 64677,
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "175269846199795712",
+              "title": "API List",
+              "href": "/175269846199795712",
+              "path": "Guidelines for Code Integration/App Server/API List",
+              "depth": 2,
+              "status": "complete",
+              "size": 323146,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "183500690604494848",
+          "title": "GUID Generation Rules",
+          "href": "/183500690604494848",
+          "path": "Guidelines for Code Integration/GUID Generation Rules",
+          "depth": 1,
+          "status": "complete",
+          "size": 13861,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "147103102021287936",
+      "title": "Guildlines for Mini Program Development",
+      "href": "/147103102021287936",
+      "path": "Guildlines for Mini Program Development",
+      "depth": 0,
+      "status": "empty",
+      "size": 3507,
+      "children": [
+        {
+          "id": "140300112461799424",
+          "title": "Mini Program Introduction and Development Environment",
+          "href": "/140300112461799424",
+          "path": "Guildlines for Mini Program Development/Mini Program Introduction and Development Environment",
+          "depth": 1,
+          "status": "complete",
+          "size": 33725,
+          "children": []
+        },
+        {
+          "id": "140650633358700544",
+          "title": "Mini Program Code Composition",
+          "href": "/140650633358700544",
+          "path": "Guildlines for Mini Program Development/Mini Program Code Composition",
+          "depth": 1,
+          "status": "partial",
+          "size": 7135,
+          "children": [
+            {
+              "id": "140650708099002368",
+              "title": "JSON Configuration",
+              "href": "/140650708099002368",
+              "path": "Guildlines for Mini Program Development/Mini Program Code Composition/JSON Configuration",
+              "depth": 2,
+              "status": "complete",
+              "size": 21503,
+              "children": []
+            },
+            {
+              "id": "140650712210567168",
+              "title": "WXML Template",
+              "href": "/140650712210567168",
+              "path": "Guildlines for Mini Program Development/Mini Program Code Composition/WXML Template",
+              "depth": 2,
+              "status": "complete",
+              "size": 115534,
+              "children": []
+            },
+            {
+              "id": "140650711081668608",
+              "title": "WXSS Style",
+              "href": "/140650711081668608",
+              "path": "Guildlines for Mini Program Development/Mini Program Code Composition/WXSS Style",
+              "depth": 2,
+              "status": "complete",
+              "size": 38298,
+              "children": []
+            },
+            {
+              "id": "140650710411628544",
+              "title": "JavaScript",
+              "href": "/140650710411628544",
+              "path": "Guildlines for Mini Program Development/Mini Program Code Composition/JavaScript",
+              "depth": 2,
+              "status": "complete",
+              "size": 63601,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "147103128457867264",
+          "title": "Guidance",
+          "href": "/147103128457867264",
+          "path": "Guildlines for Mini Program Development/Guidance",
+          "depth": 1,
+          "status": "partial",
+          "size": 7114,
+          "children": [
+            {
+              "id": "147103704678871040",
+              "title": "Learn About Mini Programs",
+              "href": "/147103704678871040",
+              "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs",
+              "depth": 2,
+              "status": "partial",
+              "size": 9570,
+              "children": [
+                {
+                  "id": "147103765390311424",
+                  "title": "Mini Program Host Environment",
+                  "href": "/147103765390311424",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/Mini Program Host Environment",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 64689,
+                  "children": []
+                },
+                {
+                  "id": "147103766979952640",
+                  "title": "Operation Mechanism",
+                  "href": "/147103766979952640",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/Operation Mechanism",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 24160,
+                  "children": []
+                },
+                {
+                  "id": "147103768150224896",
+                  "title": "Code Structure",
+                  "href": "/147103768150224896",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/Code Structure",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 62868,
+                  "children": []
+                },
+                {
+                  "id": "181895483376881664",
+                  "title": "JavaScript Support Overview",
+                  "href": "/181895483376881664",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/JavaScript Support Overview",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 39590,
+                  "children": []
+                },
+                {
+                  "id": "147103769237094400",
+                  "title": "Directory Structure",
+                  "href": "/147103769237094400",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/Directory Structure",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 26648,
+                  "children": []
+                },
+                {
+                  "id": "181895338363482112",
+                  "title": "Mini Program Update Mechanism",
+                  "href": "/181895338363482112",
+                  "path": "Guildlines for Mini Program Development/Guidance/Learn About Mini Programs/Mini Program Update Mechanism",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 36804,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147103706021265408",
+              "title": "Configuring Mini Program",
+              "href": "/147103706021265408",
+              "path": "Guildlines for Mini Program Development/Guidance/Configuring Mini Program",
+              "depth": 2,
+              "status": "partial",
+              "size": 9569,
+              "children": [
+                {
+                  "id": "147103801850228736",
+                  "title": "Global and Page Configuration",
+                  "href": "/147103801850228736",
+                  "path": "Guildlines for Mini Program Development/Guidance/Configuring Mini Program/Global and Page Configuration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 32602,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147103708167483392",
+              "title": "Mini Program Framework",
+              "href": "/147103708167483392",
+              "path": "Guildlines for Mini Program Development/Guidance/Mini Program Framework",
+              "depth": 2,
+              "status": "partial",
+              "size": 9567,
+              "children": [
+                {
+                  "id": "147107963718807552",
+                  "title": "Introduce",
+                  "href": "/147107963718807552",
+                  "path": "Guildlines for Mini Program Development/Guidance/Mini Program Framework/Introduce",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 24567,
+                  "children": []
+                },
+                {
+                  "id": "147107979335249920",
+                  "title": "Logic Layer",
+                  "href": "/147107979335249920",
+                  "path": "Guildlines for Mini Program Development/Guidance/Mini Program Framework/Logic Layer",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 166185,
+                  "children": []
+                },
+                {
+                  "id": "147107977832640512",
+                  "title": "View Layer",
+                  "href": "/147107977832640512",
+                  "path": "Guildlines for Mini Program Development/Guidance/Mini Program Framework/View Layer",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 342039,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147103709745086464",
+              "title": "Custom Components",
+              "href": "/147103709745086464",
+              "path": "Guildlines for Mini Program Development/Guidance/Custom Components",
+              "depth": 2,
+              "status": "complete",
+              "size": 725213,
+              "children": []
+            },
+            {
+              "id": "147103711808462848",
+              "title": "Basic Competencies",
+              "href": "/147103711808462848",
+              "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies",
+              "depth": 2,
+              "status": "partial",
+              "size": 9563,
+              "children": [
+                {
+                  "id": "147376310961082368",
+                  "title": "Network",
+                  "href": "/147376310961082368",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Network",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 37868,
+                  "children": []
+                },
+                {
+                  "id": "147107999128764416",
+                  "title": "Storage",
+                  "href": "/147107999128764416",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Storage",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 18117,
+                  "children": []
+                },
+                {
+                  "id": "147108001073496064",
+                  "title": "File System",
+                  "href": "/147108001073496064",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/File System",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 48688,
+                  "children": []
+                },
+                {
+                  "id": "147108002536587264",
+                  "title": "Subpackage Loading",
+                  "href": "/147108002536587264",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Subpackage Loading",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 114183,
+                  "children": []
+                },
+                {
+                  "id": "147108005312217088",
+                  "title": "Canvas",
+                  "href": "/147108005312217088",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Canvas",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 120059,
+                  "children": []
+                },
+                {
+                  "id": "147108006832603136",
+                  "title": "Custom TabBar",
+                  "href": "/147108006832603136",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Custom TabBar",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 42916,
+                  "children": []
+                },
+                {
+                  "id": "147108044887846912",
+                  "title": "Multi-Threaded Worker",
+                  "href": "/147108044887846912",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/Multi-Threaded Worker",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 39993,
+                  "children": []
+                },
+                {
+                  "id": "147108046122418176",
+                  "title": "DarkMode Adaptation Guide",
+                  "href": "/147108046122418176",
+                  "path": "Guildlines for Mini Program Development/Guidance/Basic Competencies/DarkMode Adaptation Guide",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 96895,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "174367559202328576",
+              "title": "Open Capabilities",
+              "href": "/174367559202328576",
+              "path": "Guildlines for Mini Program Development/Guidance/Open Capabilities",
+              "depth": 2,
+              "status": "partial",
+              "size": 9562,
+              "children": [
+                {
+                  "id": "174282765504303104",
+                  "title": "Banner Ad",
+                  "href": "/174282765504303104",
+                  "path": "Guildlines for Mini Program Development/Guidance/Open Capabilities/Banner Ad",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 26950,
+                  "children": []
+                },
+                {
+                  "id": "174282791305564160",
+                  "title": "Rewarded Video Ad",
+                  "href": "/174282791305564160",
+                  "path": "Guildlines for Mini Program Development/Guidance/Open Capabilities/Rewarded Video Ad",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 47733,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "147103130669314048",
+          "title": "Framework",
+          "href": "/147103130669314048",
+          "path": "Guildlines for Mini Program Development/Framework",
+          "depth": 1,
+          "status": "partial",
+          "size": 7115,
+          "children": [
+            {
+              "id": "147103804318253056",
+              "title": "Mini Program Configuration",
+              "href": "/147103804318253056",
+              "path": "Guildlines for Mini Program Development/Framework/Mini Program Configuration",
+              "depth": 2,
+              "status": "partial",
+              "size": 9148,
+              "children": [
+                {
+                  "id": "147107686416396288",
+                  "title": "Project Configuration",
+                  "href": "/147107686416396288",
+                  "path": "Guildlines for Mini Program Development/Framework/Mini Program Configuration/Project Configuration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 77086,
+                  "children": []
+                },
+                {
+                  "id": "147107695675322368",
+                  "title": "Global Configuration",
+                  "href": "/147107695675322368",
+                  "path": "Guildlines for Mini Program Development/Framework/Mini Program Configuration/Global Configuration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 154858,
+                  "children": []
+                },
+                {
+                  "id": "147107699653636096",
+                  "title": "Page Configuration",
+                  "href": "/147107699653636096",
+                  "path": "Guildlines for Mini Program Development/Framework/Mini Program Configuration/Page Configuration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 50493,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147103997844795392",
+              "title": "Framework Interface",
+              "href": "/147103997844795392",
+              "path": "Guildlines for Mini Program Development/Framework/Framework Interface",
+              "depth": 2,
+              "status": "partial",
+              "size": 9141,
+              "children": [
+                {
+                  "id": "147107725409263616",
+                  "title": "App",
+                  "href": "/147107725409263616",
+                  "path": "Guildlines for Mini Program Development/Framework/Framework Interface/App",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 65692,
+                  "children": []
+                },
+                {
+                  "id": "147107727285829632",
+                  "title": "Page",
+                  "href": "/147107727285829632",
+                  "path": "Guildlines for Mini Program Development/Framework/Framework Interface/Page",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 200010,
+                  "children": []
+                },
+                {
+                  "id": "147107728855826432",
+                  "title": "Custom Components",
+                  "href": "/147107728855826432",
+                  "path": "Guildlines for Mini Program Development/Framework/Framework Interface/Custom Components",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 135666,
+                  "children": []
+                },
+                {
+                  "id": "147107730653855744",
+                  "title": "Modularity",
+                  "href": "/147107730653855744",
+                  "path": "Guildlines for Mini Program Development/Framework/Framework Interface/Modularity",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 74785,
+                  "children": []
+                },
+                {
+                  "id": "147107732457287680",
+                  "title": "Basic Function",
+                  "href": "/147107732457287680",
+                  "path": "Guildlines for Mini Program Development/Framework/Framework Interface/Basic Function",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 28600,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147104265453715456",
+              "title": "WXML Syntax Reference",
+              "href": "/147104265453715456",
+              "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference",
+              "depth": 2,
+              "status": "partial",
+              "size": 9143,
+              "children": [
+                {
+                  "id": "147107760508469248",
+                  "title": "Introduce",
+                  "href": "/147107760508469248",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/Introduce",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 45884,
+                  "children": []
+                },
+                {
+                  "id": "147107762529579008",
+                  "title": "Data Binding",
+                  "href": "/147107762529579008",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/Data Binding",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 94277,
+                  "children": []
+                },
+                {
+                  "id": "147107768642777088",
+                  "title": "List Rendering",
+                  "href": "/147107768642777088",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/List Rendering",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 96664,
+                  "children": []
+                },
+                {
+                  "id": "147107770715357184",
+                  "title": "Conditional Rendering",
+                  "href": "/147107770715357184",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/Conditional Rendering",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 23962,
+                  "children": []
+                },
+                {
+                  "id": "147107772243587072",
+                  "title": "Templates",
+                  "href": "/147107772243587072",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/Templates",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 29681,
+                  "children": []
+                },
+                {
+                  "id": "147107773784797184",
+                  "title": "Referencing",
+                  "href": "/147107773784797184",
+                  "path": "Guildlines for Mini Program Development/Framework/WXML Syntax Reference/Referencing",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 29737,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147104264072740864",
+              "title": "WXS Syntax Reference",
+              "href": "/147104264072740864",
+              "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference",
+              "depth": 2,
+              "status": "partial",
+              "size": 9142,
+              "children": [
+                {
+                  "id": "147107813627011072",
+                  "title": "Introduce",
+                  "href": "/147107813627011072",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Introduce",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 17985,
+                  "children": []
+                },
+                {
+                  "id": "147107815726804992",
+                  "title": "WXS Modules",
+                  "href": "/147107815726804992",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/WXS Modules",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 65305,
+                  "children": []
+                },
+                {
+                  "id": "147107817194930176",
+                  "title": "Variables",
+                  "href": "/147107817194930176",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Variables",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 23214,
+                  "children": []
+                },
+                {
+                  "id": "147107818582061056",
+                  "title": "Annotations",
+                  "href": "/147107818582061056",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Annotations",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 16841,
+                  "children": []
+                },
+                {
+                  "id": "147107820093059072",
+                  "title": "Operators",
+                  "href": "/147107820093059072",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Operators",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 194892,
+                  "children": []
+                },
+                {
+                  "id": "147107847773564928",
+                  "title": "Statements",
+                  "href": "/147107847773564928",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Statements",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 39870,
+                  "children": []
+                },
+                {
+                  "id": "147107850084446208",
+                  "title": "Data Types",
+                  "href": "/147107850084446208",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Data Types",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 115773,
+                  "children": []
+                },
+                {
+                  "id": "147107852107329536",
+                  "title": "Base Library",
+                  "href": "/147107852107329536",
+                  "path": "Guildlines for Mini Program Development/Framework/WXS Syntax Reference/Base Library",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 38308,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "131249431933407232",
+              "title": "Availability",
+              "href": "/131249431933407232",
+              "path": "Guildlines for Mini Program Development/Framework/Availability",
+              "depth": 2,
+              "status": "complete",
+              "size": 108897,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "131249429748174848",
+          "title": "Components",
+          "href": "/131249429748174848",
+          "path": "Guildlines for Mini Program Development/Components",
+          "depth": 1,
+          "status": "partial",
+          "size": 7116,
+          "children": [
+            {
+              "id": "131249430010318848",
+              "title": "Component Overview",
+              "href": "/131249430010318848",
+              "path": "Guildlines for Mini Program Development/Components/Component Overview",
+              "depth": 2,
+              "status": "complete",
+              "size": 63293,
+              "children": []
+            },
+            {
+              "id": "131249429996687360",
+              "title": "Native Components",
+              "href": "/131249429996687360",
+              "path": "Guildlines for Mini Program Development/Components/Native Components",
+              "depth": 2,
+              "status": "complete",
+              "size": 168015,
+              "children": []
+            },
+            {
+              "id": "131249429968375808",
+              "title": "View Container",
+              "href": "/131249429968375808",
+              "path": "Guildlines for Mini Program Development/Components/View Container",
+              "depth": 2,
+              "status": "complete",
+              "size": 439180,
+              "children": []
+            },
+            {
+              "id": "131249429946355712",
+              "title": "Fundamentals",
+              "href": "/131249429946355712",
+              "path": "Guildlines for Mini Program Development/Components/Fundamentals",
+              "depth": 2,
+              "status": "complete",
+              "size": 363279,
+              "children": []
+            },
+            {
+              "id": "131249429897072640",
+              "title": "Map Component",
+              "href": "/131249429897072640",
+              "path": "Guildlines for Mini Program Development/Components/Map Component",
+              "depth": 2,
+              "status": "complete",
+              "size": 350000,
+              "children": []
+            },
+            {
+              "id": "131249429853032448",
+              "title": "Media Component",
+              "href": "/131249429853032448",
+              "path": "Guildlines for Mini Program Development/Components/Media Component",
+              "depth": 2,
+              "status": "complete",
+              "size": 520307,
+              "children": []
+            },
+            {
+              "id": "131249429838352384",
+              "title": "Open Capabilities",
+              "href": "/131249429838352384",
+              "path": "Guildlines for Mini Program Development/Components/Open Capabilities",
+              "depth": 2,
+              "status": "complete",
+              "size": 54170,
+              "children": []
+            },
+            {
+              "id": "131249429823672320",
+              "title": "Canvas",
+              "href": "/131249429823672320",
+              "path": "Guildlines for Mini Program Development/Components/Canvas",
+              "depth": 2,
+              "status": "complete",
+              "size": 94492,
+              "children": []
+            },
+            {
+              "id": "131249429807943680",
+              "title": "Navigation Component",
+              "href": "/131249429807943680",
+              "path": "Guildlines for Mini Program Development/Components/Navigation Component",
+              "depth": 2,
+              "status": "complete",
+              "size": 68097,
+              "children": []
+            },
+            {
+              "id": "131249429760757760",
+              "title": "Form Component",
+              "href": "/131249429760757760",
+              "path": "Guildlines for Mini Program Development/Components/Form Component",
+              "depth": 2,
+              "status": "complete",
+              "size": 1204662,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "131249430026047488",
+          "title": "API",
+          "href": "/131249430026047488",
+          "path": "Guildlines for Mini Program Development/API",
+          "depth": 1,
+          "status": "partial",
+          "size": 7109,
+          "children": [
+            {
+              "id": "174465392269332480",
+              "title": "API Overview",
+              "href": "/174465392269332480",
+              "path": "Guildlines for Mini Program Development/API/API Overview",
+              "depth": 2,
+              "status": "complete",
+              "size": 1082583,
+              "children": []
+            },
+            {
+              "id": "131249431464693760",
+              "title": "Basic",
+              "href": "/131249431464693760",
+              "path": "Guildlines for Mini Program Development/API/Basic",
+              "depth": 2,
+              "status": "complete",
+              "size": 706196,
+              "children": []
+            },
+            {
+              "id": "131249430070087680",
+              "title": "Routing",
+              "href": "/131249430070087680",
+              "path": "Guildlines for Mini Program Development/API/Routing",
+              "depth": 2,
+              "status": "complete",
+              "size": 80768,
+              "children": []
+            },
+            {
+              "id": "131249430054359040",
+              "title": "Navigation",
+              "href": "/131249430054359040",
+              "path": "Guildlines for Mini Program Development/API/Navigation",
+              "depth": 2,
+              "status": "complete",
+              "size": 64293,
+              "children": []
+            },
+            {
+              "id": "131249430039678976",
+              "title": "Share",
+              "href": "/131249430039678976",
+              "path": "Guildlines for Mini Program Development/API/Share",
+              "depth": 2,
+              "status": "complete",
+              "size": 93338,
+              "children": []
+            },
+            {
+              "id": "131249430085816320",
+              "title": "Interface",
+              "href": "/131249430085816320",
+              "path": "Guildlines for Mini Program Development/API/Interface",
+              "depth": 2,
+              "status": "complete",
+              "size": 15215,
+              "children": [
+                {
+                  "id": "131249430268268544",
+                  "title": "Window",
+                  "href": "/131249430268268544",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Window",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 32872,
+                  "children": []
+                },
+                {
+                  "id": "131249430253588480",
+                  "title": "Font",
+                  "href": "/131249430253588480",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Font",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 54408,
+                  "children": []
+                },
+                {
+                  "id": "131249430230519808",
+                  "title": "Interaction",
+                  "href": "/131249430230519808",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Interaction",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 143466,
+                  "children": []
+                },
+                {
+                  "id": "131249430213742592",
+                  "title": "Navigation Bar",
+                  "href": "/131249430213742592",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Navigation Bar",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 73184,
+                  "children": []
+                },
+                {
+                  "id": "131249430199062528",
+                  "title": "Background",
+                  "href": "/131249430199062528",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Background",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 50389,
+                  "children": []
+                },
+                {
+                  "id": "131249430177042432",
+                  "title": "TabBar",
+                  "href": "/131249430177042432",
+                  "path": "Guildlines for Mini Program Development/API/Interface/TabBar",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 99572,
+                  "children": []
+                },
+                {
+                  "id": "131249430163410944",
+                  "title": "Pull-Down Refresh",
+                  "href": "/131249430163410944",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Pull-Down Refresh",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 38611,
+                  "children": []
+                },
+                {
+                  "id": "131249430147682304",
+                  "title": "Scroll",
+                  "href": "/131249430147682304",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Scroll",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 58137,
+                  "children": []
+                },
+                {
+                  "id": "131249430126710784",
+                  "title": "Animation",
+                  "href": "/131249430126710784",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Animation",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 163462,
+                  "children": []
+                },
+                {
+                  "id": "131249430113079296",
+                  "title": "Custom Component",
+                  "href": "/131249430113079296",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Custom Component",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 34793,
+                  "children": []
+                },
+                {
+                  "id": "131249430098399232",
+                  "title": "Menu",
+                  "href": "/131249430098399232",
+                  "path": "Guildlines for Mini Program Development/API/Interface/Menu",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 26929,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "131249430281900032",
+              "title": "Network",
+              "href": "/131249430281900032",
+              "path": "Guildlines for Mini Program Development/API/Network",
+              "depth": 2,
+              "status": "complete",
+              "size": 15213,
+              "children": [
+                {
+                  "id": "131249430409826304",
+                  "title": "UDP Communication",
+                  "href": "/131249430409826304",
+                  "path": "Guildlines for Mini Program Development/API/Network/UDP Communication",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 118906,
+                  "children": []
+                },
+                {
+                  "id": "131249430394097664",
+                  "title": "mDNS",
+                  "href": "/131249430394097664",
+                  "path": "Guildlines for Mini Program Development/API/Network/mDNS",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 93876,
+                  "children": []
+                },
+                {
+                  "id": "131249430377320448",
+                  "title": "Make Request",
+                  "href": "/131249430377320448",
+                  "path": "Guildlines for Mini Program Development/API/Network/Make Request",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 94391,
+                  "children": []
+                },
+                {
+                  "id": "131249430355300352",
+                  "title": "Upload",
+                  "href": "/131249430355300352",
+                  "path": "Guildlines for Mini Program Development/API/Network/Upload",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 95726,
+                  "children": []
+                },
+                {
+                  "id": "131249430328037376",
+                  "title": "Websocket",
+                  "href": "/131249430328037376",
+                  "path": "Guildlines for Mini Program Development/API/Network/Websocket",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 131868,
+                  "children": []
+                },
+                {
+                  "id": "131249430311260160",
+                  "title": "Download",
+                  "href": "/131249430311260160",
+                  "path": "Guildlines for Mini Program Development/API/Network/Download",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 86181,
+                  "children": []
+                },
+                {
+                  "id": "131249430294482944",
+                  "title": "TCP Communication",
+                  "href": "/131249430294482944",
+                  "path": "Guildlines for Mini Program Development/API/Network/TCP Communication",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 111883,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "179444158781960192",
+              "title": "Payment",
+              "href": "/179444158781960192",
+              "path": "Guildlines for Mini Program Development/API/Payment",
+              "depth": 2,
+              "status": "complete",
+              "size": 45338,
+              "children": []
+            },
+            {
+              "id": "131249431444770816",
+              "title": "Data Cache",
+              "href": "/131249431444770816",
+              "path": "Guildlines for Mini Program Development/API/Data Cache",
+              "depth": 2,
+              "status": "complete",
+              "size": 222400,
+              "children": []
+            },
+            {
+              "id": "131249431749906432",
+              "title": "Data Analysis",
+              "href": "/131249431749906432",
+              "path": "Guildlines for Mini Program Development/API/Data Analysis",
+              "depth": 2,
+              "status": "complete",
+              "size": 17491,
+              "children": []
+            },
+            {
+              "id": "131249431508733952",
+              "title": "Canvas",
+              "href": "/131249431508733952",
+              "path": "Guildlines for Mini Program Development/API/Canvas",
+              "depth": 2,
+              "status": "complete",
+              "size": 15212,
+              "children": [
+                {
+                  "id": "131249431570599936",
+                  "title": "Canvas Overview",
+                  "href": "/131249431570599936",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/Canvas Overview",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 161189,
+                  "children": []
+                },
+                {
+                  "id": "131249431620931584",
+                  "title": "OffscreenCanvas",
+                  "href": "/131249431620931584",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/OffscreenCanvas",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 26458,
+                  "children": []
+                },
+                {
+                  "id": "131249431604154368",
+                  "title": "Path2D",
+                  "href": "/131249431604154368",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/Path2D",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 48433,
+                  "children": []
+                },
+                {
+                  "id": "131249431590522880",
+                  "title": "Canvas",
+                  "href": "/131249431590522880",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/Canvas",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 37289,
+                  "children": []
+                },
+                {
+                  "id": "131249431540191232",
+                  "title": "CanvasContext",
+                  "href": "/131249431540191232",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/CanvasContext",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 337179,
+                  "children": []
+                },
+                {
+                  "id": "131249431521316864",
+                  "title": "Color",
+                  "href": "/131249431521316864",
+                  "path": "Guildlines for Mini Program Development/API/Canvas/Color",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 99033,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "147391331470868480",
+              "title": "Worker",
+              "href": "/147391331470868480",
+              "path": "Guildlines for Mini Program Development/API/Worker",
+              "depth": 2,
+              "status": "complete",
+              "size": 43335,
+              "children": []
+            },
+            {
+              "id": "131249430425554944",
+              "title": "Media",
+              "href": "/131249430425554944",
+              "path": "Guildlines for Mini Program Development/API/Media",
+              "depth": 2,
+              "status": "complete",
+              "size": 15211,
+              "children": [
+                {
+                  "id": "131249430676164608",
+                  "title": "Rich Text",
+                  "href": "/131249430676164608",
+                  "path": "Guildlines for Mini Program Development/API/Media/Rich Text",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 126303,
+                  "children": []
+                },
+                {
+                  "id": "131249430636318720",
+                  "title": "Video",
+                  "href": "/131249430636318720",
+                  "path": "Guildlines for Mini Program Development/API/Media/Video",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 177410,
+                  "children": []
+                },
+                {
+                  "id": "131249430618492928",
+                  "title": "Recording",
+                  "href": "/131249430618492928",
+                  "path": "Guildlines for Mini Program Development/API/Media/Recording",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 100423,
+                  "children": []
+                },
+                {
+                  "id": "131249430596472832",
+                  "title": "Background Audio",
+                  "href": "/131249430596472832",
+                  "path": "Guildlines for Mini Program Development/API/Media/Background Audio",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 152853,
+                  "children": []
+                },
+                {
+                  "id": "131249430549286912",
+                  "title": "Map",
+                  "href": "/131249430549286912",
+                  "path": "Guildlines for Mini Program Development/API/Media/Map",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 553710,
+                  "children": []
+                },
+                {
+                  "id": "131249430517829632",
+                  "title": "Real-Time Audio/Video",
+                  "href": "/131249430517829632",
+                  "path": "Guildlines for Mini Program Development/API/Media/Real-Time Audio-Video",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 226045,
+                  "children": []
+                },
+                {
+                  "id": "131249430503149568",
+                  "title": "Transparent Video",
+                  "href": "/131249430503149568",
+                  "path": "Guildlines for Mini Program Development/API/Media/Transparent Video",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 67058,
+                  "children": []
+                },
+                {
+                  "id": "131249430485323776",
+                  "title": "Camera",
+                  "href": "/131249430485323776",
+                  "path": "Guildlines for Mini Program Development/API/Media/Camera",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 94944,
+                  "children": []
+                },
+                {
+                  "id": "131249430462255104",
+                  "title": "Image",
+                  "href": "/131249430462255104",
+                  "path": "Guildlines for Mini Program Development/API/Media/Image",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 163065,
+                  "children": []
+                },
+                {
+                  "id": "131249430439186432",
+                  "title": "Audio",
+                  "href": "/131249430439186432",
+                  "path": "Guildlines for Mini Program Development/API/Media/Audio",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 252770,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "131249431726837760",
+              "title": "WXML",
+              "href": "/131249431726837760",
+              "path": "Guildlines for Mini Program Development/API/WXML",
+              "depth": 2,
+              "status": "complete",
+              "size": 191710,
+              "children": []
+            },
+            {
+              "id": "131249431634563072",
+              "title": "File",
+              "href": "/131249431634563072",
+              "path": "Guildlines for Mini Program Development/API/File",
+              "depth": 2,
+              "status": "complete",
+              "size": 1266571,
+              "children": []
+            },
+            {
+              "id": "131249430742224896",
+              "title": "Device",
+              "href": "/131249430742224896",
+              "path": "Guildlines for Mini Program Development/API/Device",
+              "depth": 2,
+              "status": "complete",
+              "size": 15212,
+              "children": [
+                {
+                  "id": "131249431427993600",
+                  "title": "Contact",
+                  "href": "/131249431427993600",
+                  "path": "Guildlines for Mini Program Development/API/Device/Contact",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 82821,
+                  "children": []
+                },
+                {
+                  "id": "131249431414362112",
+                  "title": "Vibration",
+                  "href": "/131249431414362112",
+                  "path": "Guildlines for Mini Program Development/API/Device/Vibration",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 41697,
+                  "children": []
+                },
+                {
+                  "id": "131249431400730624",
+                  "title": "Battery",
+                  "href": "/131249431400730624",
+                  "path": "Guildlines for Mini Program Development/API/Device/Battery",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 42649,
+                  "children": []
+                },
+                {
+                  "id": "131249431383953408",
+                  "title": "Screen",
+                  "href": "/131249431383953408",
+                  "path": "Guildlines for Mini Program Development/API/Device/Screen",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 114768,
+                  "children": []
+                },
+                {
+                  "id": "131249431368224768",
+                  "title": "Memory",
+                  "href": "/131249431368224768",
+                  "path": "Guildlines for Mini Program Development/API/Device/Memory",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 44994,
+                  "children": []
+                },
+                {
+                  "id": "131249431353544704",
+                  "title": "Device Motion",
+                  "href": "/131249431353544704",
+                  "path": "Guildlines for Mini Program Development/API/Device/Device Motion",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 60078,
+                  "children": []
+                },
+                {
+                  "id": "131249431339913216",
+                  "title": "Accessibility",
+                  "href": "/131249431339913216",
+                  "path": "Guildlines for Mini Program Development/API/Device/Accessibility",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 37190,
+                  "children": []
+                },
+                {
+                  "id": "131249431325233152",
+                  "title": "Network",
+                  "href": "/131249431325233152",
+                  "path": "Guildlines for Mini Program Development/API/Device/Network",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 65619,
+                  "children": []
+                },
+                {
+                  "id": "131249431309504512",
+                  "title": "Keyboard",
+                  "href": "/131249431309504512",
+                  "path": "Guildlines for Mini Program Development/API/Device/Keyboard",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 68832,
+                  "children": []
+                },
+                {
+                  "id": "131249431268610048",
+                  "title": "Phone Call",
+                  "href": "/131249431268610048",
+                  "path": "Guildlines for Mini Program Development/API/Device/Phone Call",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 39160,
+                  "children": []
+                },
+                {
+                  "id": "131249431253929984",
+                  "title": "Accelerometer",
+                  "href": "/131249431253929984",
+                  "path": "Guildlines for Mini Program Development/API/Device/Accelerometer",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 70019,
+                  "children": []
+                },
+                {
+                  "id": "131249431239249920",
+                  "title": "Compass",
+                  "href": "/131249431239249920",
+                  "path": "Guildlines for Mini Program Development/API/Device/Compass",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 66456,
+                  "children": []
+                },
+                {
+                  "id": "131249431214084096",
+                  "title": "Gyroscope",
+                  "href": "/131249431214084096",
+                  "path": "Guildlines for Mini Program Development/API/Device/Gyroscope",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 58648,
+                  "children": []
+                },
+                {
+                  "id": "131249431201501184",
+                  "title": "SMS",
+                  "href": "/131249431201501184",
+                  "path": "Guildlines for Mini Program Development/API/Device/SMS",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 37165,
+                  "children": []
+                },
+                {
+                  "id": "131249431186821120",
+                  "title": "Code Scanning",
+                  "href": "/131249431186821120",
+                  "path": "Guildlines for Mini Program Development/API/Device/Code Scanning",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 61292,
+                  "children": []
+                },
+                {
+                  "id": "131249431167946752",
+                  "title": "Encryption",
+                  "href": "/131249431167946752",
+                  "path": "Guildlines for Mini Program Development/API/Device/Encryption",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 44542,
+                  "children": []
+                },
+                {
+                  "id": "131249431145926656",
+                  "title": "NFC－Ndef",
+                  "href": "/131249431145926656",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－Ndef",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 122511,
+                  "children": []
+                },
+                {
+                  "id": "131249431117615104",
+                  "title": "NFC－NfcA",
+                  "href": "/131249431117615104",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－NfcA",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 199355,
+                  "children": []
+                },
+                {
+                  "id": "131249431093497856",
+                  "title": "NFC－NfcB",
+                  "href": "/131249431093497856",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－NfcB",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 154812,
+                  "children": []
+                },
+                {
+                  "id": "131249431068332032",
+                  "title": "NFC－NfcF",
+                  "href": "/131249431068332032",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－NfcF",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 155141,
+                  "children": []
+                },
+                {
+                  "id": "131249431041069056",
+                  "title": "NFC－NfcV",
+                  "href": "/131249431041069056",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－NfcV",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 155619,
+                  "children": []
+                },
+                {
+                  "id": "131249431022194688",
+                  "title": "WiFi",
+                  "href": "/131249431022194688",
+                  "path": "Guildlines for Mini Program Development/API/Device/WiFi",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 122014,
+                  "children": []
+                },
+                {
+                  "id": "131249431006466048",
+                  "title": "Calendar",
+                  "href": "/131249431006466048",
+                  "path": "Guildlines for Mini Program Development/API/Device/Calendar",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 65895,
+                  "children": []
+                },
+                {
+                  "id": "131249430991785984",
+                  "title": "Clipboard",
+                  "href": "/131249430991785984",
+                  "path": "Guildlines for Mini Program Development/API/Device/Clipboard",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 57958,
+                  "children": []
+                },
+                {
+                  "id": "131249430978154496",
+                  "title": "NFC－getNFCAdapter",
+                  "href": "/131249430978154496",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－getNFCAdapter",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 42419,
+                  "children": []
+                },
+                {
+                  "id": "131249430959280128",
+                  "title": "NFC－NFCAdapter",
+                  "href": "/131249430959280128",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－NFCAdapter",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 102860,
+                  "children": []
+                },
+                {
+                  "id": "131249430933065728",
+                  "title": "NFC－IsoDep",
+                  "href": "/131249430933065728",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－IsoDep",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 176864,
+                  "children": []
+                },
+                {
+                  "id": "131249430901608448",
+                  "title": "NFC－MifareClassic",
+                  "href": "/131249430901608448",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－MifareClassic",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 155392,
+                  "children": []
+                },
+                {
+                  "id": "131249430876442624",
+                  "title": "NFC－MifareUltralight",
+                  "href": "/131249430876442624",
+                  "path": "Guildlines for Mini Program Development/API/Device/NFC－MifareUltralight",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 155586,
+                  "children": []
+                },
+                {
+                  "id": "131249430840791040",
+                  "title": "Bluetooth - Low Energy Central Device",
+                  "href": "/131249430840791040",
+                  "path": "Guildlines for Mini Program Development/API/Device/Bluetooth - Low Energy Central Device",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 369463,
+                  "children": []
+                },
+                {
+                  "id": "131249430815625216",
+                  "title": "Bluetooth - Low Energy Peripheral Device",
+                  "href": "/131249430815625216",
+                  "path": "Guildlines for Mini Program Development/API/Device/Bluetooth - Low Energy Peripheral Device",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 199475,
+                  "children": []
+                },
+                {
+                  "id": "131249430797799424",
+                  "title": "Bluetooth - Beacon",
+                  "href": "/131249430797799424",
+                  "path": "Guildlines for Mini Program Development/API/Device/Bluetooth - Beacon",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 109659,
+                  "children": []
+                },
+                {
+                  "id": "131249430754807808",
+                  "title": "Bluetooth - General",
+                  "href": "/131249430754807808",
+                  "path": "Guildlines for Mini Program Development/API/Device/Bluetooth - General",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 292255,
+                  "children": []
+                },
+                {
+                  "id": "187215444015812608",
+                  "title": "Biometric Authentication",
+                  "href": "/187215444015812608",
+                  "path": "Guildlines for Mini Program Development/API/Device/Biometric Authentication",
+                  "depth": 3,
+                  "status": "complete",
+                  "size": 65692,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "131249430718107648",
+              "title": "Location",
+              "href": "/131249430718107648",
+              "path": "Guildlines for Mini Program Development/API/Location",
+              "depth": 2,
+              "status": "complete",
+              "size": 168859,
+              "children": []
+            },
+            {
+              "id": "131249430691893248",
+              "title": "Open APIs",
+              "href": "/131249430691893248",
+              "path": "Guildlines for Mini Program Development/API/Open APIs",
+              "depth": 2,
+              "status": "complete",
+              "size": 264453,
+              "children": []
+            },
+            {
+              "id": "131249431782412288",
+              "title": "Custom APIs",
+              "href": "/131249431782412288",
+              "path": "Guildlines for Mini Program Development/API/Custom APIs",
+              "depth": 2,
+              "status": "complete",
+              "size": 68827,
+              "children": []
+            },
+            {
+              "id": "131249431762489344",
+              "title": "Sensitive APIs",
+              "href": "/131249431762489344",
+              "path": "Guildlines for Mini Program Development/API/Sensitive APIs",
+              "depth": 2,
+              "status": "complete",
+              "size": 38489,
+              "children": []
+            },
+            {
+              "id": "156084488605347840",
+              "title": "H5 Real-Time Communication",
+              "href": "/156084488605347840",
+              "path": "Guildlines for Mini Program Development/API/H5 Real-Time Communication",
+              "depth": 2,
+              "status": "complete",
+              "size": 32242,
+              "children": []
+            },
+            {
+              "id": "174282795294441472",
+              "title": "Ad",
+              "href": "/174282795294441472",
+              "path": "Guildlines for Mini Program Development/API/Ad",
+              "depth": 2,
+              "status": "complete",
+              "size": 63433,
+              "children": []
+            },
+            {
+              "id": "187214270411747328",
+              "title": "Authorization Settings",
+              "href": "/187214270411747328",
+              "path": "Guildlines for Mini Program Development/API/Authorization Settings",
+              "depth": 2,
+              "status": "complete",
+              "size": 76551,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "166118954885279744",
+          "title": "Server Backend",
+          "href": "/166118954885279744",
+          "path": "Guildlines for Mini Program Development/Server Backend",
+          "depth": 1,
+          "status": "partial",
+          "size": 7120,
+          "children": [
+            {
+              "id": "166119061846323200",
+              "title": "Mini Program Login",
+              "href": "/166119061846323200",
+              "path": "Guildlines for Mini Program Development/Server Backend/Mini Program Login",
+              "depth": 2,
+              "status": "complete",
+              "size": 84823,
+              "children": []
+            },
+            {
+              "id": "166119083146416128",
+              "title": "Subscription Message",
+              "href": "/166119083146416128",
+              "path": "Guildlines for Mini Program Development/Server Backend/Subscription Message",
+              "depth": 2,
+              "status": "complete",
+              "size": 92120,
+              "children": []
+            },
+            {
+              "id": "171472710936965120",
+              "title": "Mini Program Payment",
+              "href": "/171472710936965120",
+              "path": "Guildlines for Mini Program Development/Server Backend/Mini Program Payment",
+              "depth": 2,
+              "status": "complete",
+              "size": 146517,
+              "children": []
+            },
+            {
+              "id": "166119313643470848",
+              "title": "Error Code",
+              "href": "/166119313643470848",
+              "path": "Guildlines for Mini Program Development/Server Backend/Error Code",
+              "depth": 2,
+              "status": "complete",
+              "size": 23510,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "147103375157374976",
+          "title": "JS SDK",
+          "href": "/147103375157374976",
+          "path": "Guildlines for Mini Program Development/JS SDK",
+          "depth": 1,
+          "status": "partial",
+          "size": 7112,
+          "children": [
+            {
+              "id": "147108256759316480",
+              "title": "web-view",
+              "href": "/147108256759316480",
+              "path": "Guildlines for Mini Program Development/JS SDK/web-view",
+              "depth": 2,
+              "status": "complete",
+              "size": 19192,
+              "children": []
+            },
+            {
+              "id": "147108258790129664",
+              "title": "API Description",
+              "href": "/147108258790129664",
+              "path": "Guildlines for Mini Program Development/JS SDK/API Description",
+              "depth": 2,
+              "status": "complete",
+              "size": 451874,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "147103378590154752",
+          "title": "Base Library",
+          "href": "/147103378590154752",
+          "path": "Guildlines for Mini Program Development/Base Library",
+          "depth": 1,
+          "status": "partial",
+          "size": 7118,
+          "children": [
+            {
+              "id": "147108262536249344",
+              "title": "Base Library Introduction",
+              "href": "/147108262536249344",
+              "path": "Guildlines for Mini Program Development/Base Library/Base Library Introduction",
+              "depth": 2,
+              "status": "complete",
+              "size": 19104,
+              "children": []
+            },
+            {
+              "id": "147108267438665728",
+              "title": "Base Library Maintenance",
+              "href": "/147108267438665728",
+              "path": "Guildlines for Mini Program Development/Base Library/Base Library Maintenance",
+              "depth": 2,
+              "status": "complete",
+              "size": 12829,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "156070469815316480",
+          "title": "IDE Operation Instructions",
+          "href": "/156070469815316480",
+          "path": "Guildlines for Mini Program Development/IDE Operation Instructions",
+          "depth": 1,
+          "status": "complete",
+          "size": 61392,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "188232035476922368",
+      "title": "TCMPP OpenAPI Documentation",
+      "href": "/188232035476922368",
+      "path": "TCMPP OpenAPI Documentation",
+      "depth": 0,
+      "status": "complete",
+      "size": 2764750,
+      "children": []
+    }
+  ],
+  "generatedAt": "2026-01-13T16:16:15.200Z"
+}

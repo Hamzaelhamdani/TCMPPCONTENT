@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCMPP Learning Platform</title>
+    <link rel="stylesheet" href="elearning_coursera.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-left">
+            <h1>TCMPP Learning Platform</h1>
+        </div>
+        <div class="nav-right">
+            <button class="nav-btn">Explorer</button>
+            <button class="nav-btn">Mes cours</button>
+            <button class="nav-btn primary-btn">Inscription</button>
+        </div>
+    </nav>
+
+    <div class="main-layout">
+        <!-- Left Sidebar: Course Modules -->
+        <aside class="left-sidebar">
+            <div class="course-header">
+                <h2 id="course-title">Chargement...</h2>
+                <p class="course-provider" id="course-provider"></p>
+            </div>
+            <div class="modules-container" id="modules-list"></div>
+        </aside>
+
+        <!-- Center Content Area -->
+        <main class="center-content">
+            <div class="content-header">
+                <div class="breadcrumb" id="breadcrumb">Accueil</div>
+                <h1 class="content-title" id="content-title">Bienvenue</h1>
+            </div>
+            <div class="content-body" id="content-body">
+                <p>Selectionnez un module dans le menu de gauche pour commencer.</p>
+            </div>
+        </main>
+
+        <!-- Right Sidebar: Progress Widget -->
+        <aside class="right-sidebar">
+            <div class="progress-widget">
+                <h3>Progression du cours</h3>
+                <div class="progress-circle-container">
+                    <svg class="progress-circle" width="120" height="120">
+                        <circle class="progress-bg" cx="60" cy="60" r="54"></circle>
+                        <circle class="progress-bar" cx="60" cy="60" r="54" id="progress-circle"></circle>
+                    </svg>
+                    <div class="progress-percent" id="progress-percent">0%</div>
+                </div>
+                <p class="progress-text" id="progress-text">0 sur 0 modules completes</p>
+            </div>
+
+            <div class="deadlines-widget">
+                <h3>Prochaines echeances</h3>
+                <div class="deadline-list" id="deadline-list">
+                    <div class="deadline-item">
+                        <div class="deadline-date">Pas d'echeance</div>
+                        <div class="deadline-text">Continuez a votre rythme</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resources-widget">
+                <h3>Ressources</h3>
+                <ul class="resource-list">
+                    <li><a href="#">Notes du cours</a></li>
+                    <li><a href="#">Forum de discussion</a></li>
+                    <li><a href="#">Aide</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <script src="elearning_coursera.js"></script>
+</body>
+</html>
